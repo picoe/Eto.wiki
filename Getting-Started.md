@@ -1,5 +1,4 @@
-System Requirements
--------------------
+# System Requirements
 
 To build, test & run Cocoa (MonoMac) and iOS (MonoTouch) applications, you must be developing on OS X.
 Conversely, to build, test & run WPF applications, you must be developing on Windows.
