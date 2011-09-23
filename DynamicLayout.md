@@ -1,0 +1,29 @@
+The DynamicLayout is the easiest and most flexible layout for Eto.Forms.  Internally, it uses [[TableLayout]] Panels to create its content. Unlike other layouts, the DynamicLayout can only be modified during creation.  Once generated, the controls cannot be moved or re-positioned like a [[TableLayout]] or [[PixelLayout]]
+
+Controls in a dynamic layout can be positioned vertically and horizontally.  Each vertical set of controls can be aligned with controls in previous horizontal sections, giving a very easy way to build forms.
+
+## Example
+
+This example creates a top section with two columns (one for the field label, and the other for the data entry), and a second section that has three columns (a spacer and two buttons aligned to the right).
+
+	var layout = new DynamicLayout(this);
+
+	layout.BeginVertical (); // create a fields section
+	layout.BeginHorizontal ();
+	layout.Add (new Label { Text = "Field 1" });
+	layout.Add (new TextBox (), true); // true == scale horizontally
+	layout.EndHorizontal ();
+
+	layout.BeginHorizontal ();
+	layout.Add (new Label { Text = "Field 2" });
+	layout.Add (new ComboBox (), true);
+	layout.EndHorizontal ();
+	layout.EndVertical ();
+
+	layout.BeginVertical (); // buttons section
+	layout.BeginHorizontal ();
+	layout.Add (null, true); // add a blank space scaled horizontally to fill space
+	layout.Add (new Button { Text = "Cancel" });
+	layout.Add (new Button { Text = "Ok" });
+	layout.EndHorizontal ();
+	layout.EndVertical ();
