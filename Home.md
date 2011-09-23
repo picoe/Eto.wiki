@@ -18,4 +18,5 @@ Some controls and functionality cannot be shared.  For example, Window.Resizable
 Other Topics
 ------------
 
+- [[Getting Started]] - Getting started with the Eto.Forms framework
 - [[Layouts]] - How controls are added and positioned on containers
