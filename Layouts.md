@@ -1,4 +1,4 @@
-Each [Container](https://github.com/picoe/Eto/blob/master/Source/Eto/Forms/Container.cs) based control (such as Panel, Window, GroupBox, etc) uses a Layout object to add child controls.  There are currently three layouts:
+Each [Container](https://github.com/picoe/Eto/blob/master/Source/Eto/Forms/Container.cs) based control (such as Panel, Window, GroupBox, etc) uses a Layout object to add child controls.  The layouts supported are:
 
 - [[TableLayout]] - Similar to how an HTML table works, with a single control per cell
 - [[PixelLayout]] - Specify X,Y co-ordinates for the position of each control (from Upper-Left)
