@@ -1,0 +1,31 @@
+Eto.Forms comes with a standard set of controls.  Controls can be subclassed to override or implement behaviour.  Each control has an implementation for each supported platform, which can be customized or replaced entirely if a particular implementation is not suitable for your use.
+
+Custom controls can either be composed entirely of Eto.Forms controls, which would work across all platforms.  If you wish to create a more complex control, or use functionality of a platform that isn't exposed in Eto.Forms, then you can create your own custom controls with implementations for each platform.
+
+The standard controls are:
+
+* [[Button]] - Standard button with text
+* [[CheckBox]] - Check box with a label
+* [[ComboBox]] - Drop down with a list of items
+* [[DateTimePicker]] - Control to enter a date and/or time
+* [[Drawable]] - Owner-drawn control using [[Graphics]] object
+* [[EnumComboBox]] - A simple way to create a combo box with values from an Enumeration
+* [[GroupBox]] - A panel with a border and optional title
+* [[ImageView]] - A view to display a single image
+* [[Label]] - Displays text
+* [[ListBox]] - A scrollable list of items
+* [[ListControl]] - Base for ListBox, ComboBox, and other list-type controls
+* [[Navigation]] - (mobile) - A pane that can present multiple pages
+* [[NumericUpDown]] - Numeric control that allows the user to adjust the value with the mouse
+* [[Panel]] - A blank panel container to add other controls
+* [[RadioButton]] - Used in a group of radio buttons to allow user to select from values
+* [[Scrollable]] - A scrollable container
+* [[Slider]] - A horizontal or vertical slider to select a value from a range
+* [[Splitter]] - Splits two panes horizontally or vertically
+* [[TabControl]] - Presents multiple TabPage containers which the user can select
+* [[TabPage]] - A single page of a TabControl
+* [[TextArea]] - Multi-line text control with scrollbars
+* [[TextBox]] - Single line text input
+* [[TextControl]] - Base for any control that contains text
+* [[TreeView]] - A control to present nodes in a tree
+* [[WebView]] - Control to present a web page through a url or static HTML
