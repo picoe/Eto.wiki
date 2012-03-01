@@ -11,6 +11,7 @@ The standard controls are:
 * [[Drawable]] - Owner-drawn control using [[Graphics]] object
 * [[EnumComboBox]] - A simple way to create a combo box with values from an Enumeration
 * [[GroupBox]] - A panel with a border and optional title
+* [[GridView]] - A virtualized grid of data with editable cells
 * [[ImageView]] - A view to display a single image
 * [[Label]] - Displays text
 * [[ListBox]] - A scrollable list of items
@@ -18,6 +19,8 @@ The standard controls are:
 * [[Navigation]] - (mobile) - A pane that can present multiple pages
 * [[NumericUpDown]] - Numeric control that allows the user to adjust the value with the mouse
 * [[Panel]] - A blank panel container to add other controls
+* [[PasswordBox]] - Enter passwords or sensitive data
+* [[ProgressBar]] - Show progress of long running tasks
 * [[RadioButton]] - Used in a group of radio buttons to allow user to select from values
 * [[Scrollable]] - A scrollable container
 * [[Slider]] - A horizontal or vertical slider to select a value from a range
