@@ -1,3 +1,3 @@
-* Tutorial 1 - [Hello Eto.Forms][tutorial-1]
+* Tutorial 1 - [Hello Eto.Forms](tutorial-1)
 
 
