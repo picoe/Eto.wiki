@@ -1,19 +1,19 @@
-To build, test & run Cocoa/MonoMac and iOS/MonoTouch applications, you must be developing on OS X.
-Conversely, to build & run WPF applications, you must be developing on Windows.
 
 ## Windows
 
-On Windows, you can target Windows Forms, GTK, and WPF.
+On Windows, you can target WPF, Windows Forms, and GTK.
 
 * Visual Studio 2010 (C# Express)
 * For GTK: [GTK for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
 
 ### Restrictions
 
-* Cannot build iOS/MonoTouch applications
+* Cannot build or run iOS/MonoTouch applications
 * Can build Cocoa/MonoMac applications, but cannot run them
 
 ## OS X
+
+On Mac OS X, you can target Cocoa/MonoMac and GTK.
 
 * [Mono 2.10 MDK/SDK](http://www.go-mono.com/mono-downloads/download.html)
 * [MonoDevelop 2.8 or greater](http://monodevelop.com)
@@ -25,6 +25,8 @@ On Windows, you can target Windows Forms, GTK, and WPF.
 * Windows Forms applications can be built, but do not run properly due to bugs in mono's implementation
 
 ## Linux
+
+On Linux, you can target GTK
 
 * [Mono 2.10](http://www.go-mono.com/mono-downloads/download.html)
 * [MonoDevelop 2.6 or greater](http://monodevelop.com)
