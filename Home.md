@@ -6,7 +6,7 @@ The Eto.Forms Framework is a cross-platform User Interface framework that uses t
 Topics
 ------
 
-- [[Getting Started]] - Getting started with the Eto.Forms framework
+- [[System Requirements]] - What you need to get started with the Eto.Forms framework
 - [[Tutorials]] - Learn how to use Eto.Forms with step by step examples
 - [[Layouts]] - How controls are added and positioned on containers
 - [[Styling]] - How to apply platform-specific code to controls
