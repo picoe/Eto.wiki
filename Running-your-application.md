@@ -21,10 +21,10 @@ already installed. To do this:
 
 	*Note:* Make sure you include Eto.dll and Eto.Platform.Mac.dll
 
-3. Modify *MyApp.app/Contents/MacOS/Launcher*, and change the *APP_NAME* and *ASSEMBLY* variables
+3. Modify **MyApp.app/Contents/MacOS/Launcher**, and change the *APP_NAME* and *ASSEMBLY* variables
 	to match your application name and startup executable respectively
 	
-4. Modify *MyApp.app/Contents/Info.plist*, and set your application's name and identifier.
+4. Modify **MyApp.app/Contents/Info.plist**, and set your application's name and identifier.
 
 5. (optional, but recommened) Add an icon and handled file type extensions, if any.
 	See [Anatomy of a Mac OS X Application Bundle](http://developer.apple.com/library/mac/documentation/CoreFoundation/Conceptual/CFBundles/BundleTypes/BundleTypes.html#//apple_ref/doc/uid/10000123i-CH101-SW19)
