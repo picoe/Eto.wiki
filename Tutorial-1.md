@@ -10,18 +10,18 @@ Preparing your Solution
 
 2. Change the project type to **Executable with GUI**
 	
-	*MonoDevelop*
+	### MonoDevelop
 	
 	1. Right click on the project, select Options
 	2. Go to Build > General
 	3. Change *Compile Target* to "Executable with GUI"
 	
-	*Visual Studio*
+	### Visual Studio
 	
-	1. Right click on the project, select Properties 
+	1. Right click on the project, select Properties
 	2. In the Application pane, set *Output Type* to "Windows Application"
 
-2. Add a reference to **Eto.dll** to your project
+3. Add a reference to **Eto.dll** to your project
 
 	*Note:* You only need to reference System.dll.  Any references to other GUI frameworks, like 
 	System.Windows.Forms should be removed.
