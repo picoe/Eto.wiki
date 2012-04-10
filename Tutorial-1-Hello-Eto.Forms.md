@@ -10,12 +10,8 @@ This tutorial will teach you how to create a simple ["Hello World"](http://en.wi
 			{
 				// sets the client (inner) size of the window for your content
 				this.ClientSize = new Size(600, 400);
-				
-				// create a label
-				var label = new Label { Text = "Hello Eto World" };
-				
-				// add the label to the window (using an extension method of DockLayout)
-				this.AddDockedControl (label);
+
+				this.Text = "Hello, Eto.Forms";
 			}
 		}
 
@@ -32,6 +28,8 @@ This tutorial will teach you how to create a simple ["Hello World"](http://en.wi
 		app.Run (args);
 
 4. In order to run your application, follow [[Running your application]]
+
+[Source Code](https://github.com/picoe/Eto/tree/master/Tutorials/Tutorial1%20-%20Hello%20World)
 
 Next: [[Tutorial 2 Menus & Toolbars]]
 
