@@ -38,4 +38,4 @@ Using a library to house all of your UI code is recommended, as it makes using i
 
 3. Reference your UI library from each of your application projects
 
-Next Steps: [[Tutorial 1 - Hello Eto.Forms]]
+Next Steps: [[Tutorial 1 Hello Eto.Forms]]
