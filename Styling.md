@@ -13,7 +13,6 @@ In your Eto.Forms UI code:
 
 In your OS X app (usually called before the application starts):
 
-	Style.Add<ListBox, NSScrollView>("main-list", (widget, control) => {
-		var table = control.DocumentView as NSTableView;
-		table.SelectionHighlightStyle = NSTableViewSelectionHighlightStyle.SourceList;
+	Style.AddHandler<ListBoxHandler>("main-list", handler => {
+		handler.Control.SelectionHighlightStyle = NSTableViewSelectionHighlightStyle.SourceList;
 	});
