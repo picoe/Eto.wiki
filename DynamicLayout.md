@@ -27,3 +27,18 @@ This example creates a top section with two columns (one for the field label, an
 	layout.Add (new Button { Text = "Ok" });
 	layout.EndHorizontal ();
 	layout.EndVertical ();
+
+Or, in short form:
+
+	var layout = new DynamicLayout(this);
+
+	layout.BeginVertical (); // fields section
+	layout.AddRow (new Label { Text = "Field 1" }, new TextBox ());
+	layout.AddRow (new Label { Text = "Field 2" }, new ComboBox ());
+	layout.EndVertical ();
+
+	layout.BeginVertical (); // buttons section
+	// passing null in AddRow () creates a scaled column
+	layout.AddRow (null, new Button { Text = "Cancel" }, new Button { Text = "Ok" });
+	layout.EndVertical ();
+	
