@@ -9,10 +9,10 @@ This example shows how to change the highlight style of a listview for MonoMac/C
 
 In your Eto.Forms UI code:
 
-	var mylist = new ListBox{ Style = "main-list" };
+	var mylist = new ListBox { Style = "main-list" };
 
 In your OS X app (usually called before the application starts):
 
-	Style.AddHandler<ListBoxHandler>("main-list", handler => {
+	Style.Add<ListBoxHandler> ("main-list", handler => {
 		handler.Control.SelectionHighlightStyle = NSTableViewSelectionHighlightStyle.SourceList;
 	});
