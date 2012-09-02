@@ -64,3 +64,15 @@ In your WPF assembly:
 			set { this.Control.Text = value; }
 		}
 	}
+
+To register your new control, you must add it to the generator.  This can be done before creating your application in your main() method.
+
+	myGenerator = new Eto.Platform.Mac.Generator (); // mac generator
+
+	// to register your handler, call this before using your class:
+	myGenerator.Add<IMyCustomControl>(typeof(MyCustomControlHandler));
+
+	// or, add the entire assembly (will scan for all IWidget-derived classes):
+	myGenerator.AddAssembly (myMacPlatformAssembly);
+
+	// create application object, and run
