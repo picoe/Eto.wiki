@@ -1,6 +1,6 @@
 Styling allows you to have platform-specific code applied to controls.  The framework allows you to easily separate the non-platform specific Eto.Forms code from the platform-specific code, usually in different assemblies.
 
-This also allows you to add custom platform-specific controls to your UI, but it is recommended to create Eto.Forms [[Custom Controls]] to allow interaction with the platform-specific code.
+This also allows you to add custom platform-specific controls to your UI, but it is recommended to create Eto.Forms [[Custom Controls|Custom Platform Controls]] to allow interaction with the platform-specific code.
 
 The style is applied using the Style property for each control.  In the platform-specific assembly/launcher, you then add styles using the static Style.Add() methods.
 
