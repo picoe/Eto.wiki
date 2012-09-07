@@ -17,9 +17,51 @@ In Eto.Forms, you can create your toolbars and menus directly using the ToolBar 
 In this tutorial, we will start from [[Tutorial 1 Hello Eto.Forms]].
 
 1. Create a new custom action
-
+```
+	public class MyAction : ButtonAction
+	{
+		public const string ActionID = "my_action";
+		
+		public MyAction ()
+		{
+			this.ID = ActionID;
+			this.MenuText = "C&lick Me";
+			this.ToolBarText = "Click Me";
+			this.TooltipText = "This shows a dialog for no reason";
+			this.Icon = Icon.FromResource ("MyResourceName.ico");
+			this.Accelerator = Application.Instance.CommonModifier | Key.M;  // control+M or cmd+M
+		}
+		
+		protected override void OnActivated (EventArgs e)
+		{
+			base.OnActivated (e);
+			
+			MessageBox.Show (Application.Instance.MainForm, "You clicked me!", "Tutorial 2", MessageBoxButtons.OK);
+		}
+	}
+```
+2. Register your action
+```
+	var actions = new GenerateActionArgs(this);
+	
+	actions.Actions.Add (new MyAction());
+```
 2. Add your new action to the menu
-
+```
+	var file = actions.Menu.FindAddSubMenu ("&File");
+	file.Actions.Add (MyAction.ActionID);
+```
 3. Add your new action to the toolbar
-
+```
+	actions.ToolBar.Add (MyAction.ActionID);
+```
 4. Add standard actions
+```
+	Application.Instance.GetSystemActions (actions, true);
+```
+5. Create your menu & toolbar for your form
+```
+	this.Menu = actions.Menu.GenerateMenuBar ();
+			
+	this.ToolBar = actions.ToolBar.GenerateToolBar ();
+```
