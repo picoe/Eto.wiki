@@ -12,27 +12,26 @@ This is an example of creating a custom text box control.
 
 In your cross-platform library:
 	
+	// interface to the platform implementations
 	public interface IMyCustomControl : IControl
 	{
 		string MyProperty { get; set; }
 	}
 
+	// control to use in your eto.forms code
 	public class MyCustomControl : Control
 	{
-		public MyCustomControl ()
-			: this (Generator.Current)
-		{
-		}
+		IMyCustomControl Handler { get { return (IMyCustomControl)base.Handler; } }
 
-		public MyCustomControl (Generator generator)
+		public MyCustomControl (Generator generator = null)
 			: base (generator, typeof (IMyCustomControl))
 		{
 		}
 
 		public string MyProperty
 		{
-			get { return handler.MyProperty; }
-			set { handler.MyProperty = value; }
+			get { return Handler.MyProperty; }
+			set { Handler.MyProperty = value; }
 		}
 	}
 
@@ -69,7 +68,7 @@ In your WPF assembly:
 		}
 	}
 
-To register your new control, you must add it to the generator.  This can be done before creating your application in your main() method.
+To register your new control, you must add it to the generator.  This can be done *before* creating your application in your main() method.
 
 	var myGenerator = new Eto.Platform.Mac.Generator (); // mac generator
 
