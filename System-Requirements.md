@@ -1,9 +1,8 @@
-
 ## Windows
 
 On Windows, you can target WPF, Windows Forms, and GTK.
 
-* Visual Studio 2010 (C# Express)
+* Visual Studio 2012 (or Express for Windows Desktop)
 * For GTK: [GTK for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
 
 ### Restrictions
@@ -16,7 +15,7 @@ On Windows, you can target WPF, Windows Forms, and GTK.
 On Mac OS X, you can target Cocoa/MonoMac and GTK.
 
 * [Mono 2.10 MDK/SDK](http://www.go-mono.com/mono-downloads/download.html)
-* [MonoDevelop 2.8 or greater](http://monodevelop.com)
+* [MonoDevelop 3.0 or greater](http://monodevelop.com)
 * For iOS: [MonoTouch](http://ios.xamarin.com/)
 
 ### Restrictions
@@ -29,7 +28,7 @@ On Mac OS X, you can target Cocoa/MonoMac and GTK.
 On Linux, you can target GTK
 
 * [Mono 2.10](http://www.go-mono.com/mono-downloads/download.html)
-* [MonoDevelop 2.6 or greater](http://monodevelop.com)
+* [MonoDevelop 3.0 or greater](http://monodevelop.com)
 * For GTK: gtk-sharp (usually installed with MonoDevelop)
 
 ### Restrictions
