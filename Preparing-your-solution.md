@@ -23,14 +23,13 @@ Creating a new application
 
 3. Add a reference to **Eto.dll** to your project
 
-	*Note:* You only need to reference System.dll.  Any references to other GUI frameworks, like 
-	System.Windows.Forms should be removed.
+	*Note:* You only need to reference System.dll.  Any references to other GUI frameworks, like *System.Windows.Forms* should be removed.
 
 
 Creating a library
 ------------------
 
-Using a library to house all of your UI code is recommended, as it makes using it from both a MonoMac project (to create self-contained .app bundles for OS X), and a Windows/Linux application much easier.  This is how the Eto.Test application is structured.
+Using a library to house all of your UI code is recommended, as it makes using it from both a MonoMac or Xamarin.Mac project (to create self-contained .app bundles for OS X), and a Windows/Linux application much easier.  This is how the Eto.Test application is structured.
 
 1. Create a new library in Visual Studio or MonoDevelop
 

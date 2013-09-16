@@ -8,7 +8,7 @@ Topics
 
 - [[System Requirements]] - What you need to get started with the Eto.Forms framework
 - [[Tutorials]] - Learn how to use Eto.Forms with step by step examples
-- [[Layouts]] - How controls are added and positioned on containers
+- [[Containers]] - The different containers to position controls on the form
 - [[Styling]] - How to apply platform-specific code to controls
 - [[Controls]] - List of all controls supported out of the box by Eto.Forms
 - [[Custom Platform Controls]] - How to create your own platform-specific custom controls

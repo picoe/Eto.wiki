@@ -10,8 +10,9 @@ The standard controls are:
 * [[DateTimePicker]] - Control to enter a date and/or time
 * [[Drawable]] - Owner-drawn control using [[Graphics]] object
 * [[EnumComboBox]] - A simple way to create a combo box with values from an Enumeration
-* [[GroupBox]] - A panel with a border and optional title
+* [[EnumRadioButtonList]] - Manages a list of radio buttons from an Enumeration
 * [[GridView]] - A virtualized grid of data with editable cells
+* [[GroupBox]] - A panel with a border and optional title
 * [[ImageView]] - A view to display a single image
 * [[Label]] - Displays text
 * [[ListBox]] - A scrollable list of items
@@ -22,7 +23,9 @@ The standard controls are:
 * [[PasswordBox]] - Enter passwords or sensitive data
 * [[ProgressBar]] - Show progress of long running tasks
 * [[RadioButton]] - Used in a group of radio buttons to allow user to select from values
+* [[RadioButtonList]] - Manages a list of radio buttons
 * [[Scrollable]] - A scrollable container
+* [[SearchBox]] - A text box with search-box functionality
 * [[Slider]] - A horizontal or vertical slider to select a value from a range
 * [[Splitter]] - Splits two panes horizontally or vertically
 * [[TabControl]] - Presents multiple TabPage containers which the user can select
@@ -31,4 +34,5 @@ The standard controls are:
 * [[TextBox]] - Single line text input
 * [[TextControl]] - Base for any control that contains text
 * [[TreeView]] - A control to present nodes in a tree
+* [[TreeGridView]] - A TreeView with columns
 * [[WebView]] - Control to present a web page through a url or static HTML
