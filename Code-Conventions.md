@@ -29,6 +29,6 @@ To determine if a control is supported, use `Generator.Supports<T>()` with the c
 
 ### Feature support
 
-To determine if a control supports a certain feature, then it should provide a `FeatureIsSupported()` method, where Feature is the corresponding name of the property or method that it references.  
+To determine if a control supports a certain feature (property, method, or event), then it should provide a `FeatureIsSupported()` method, where Feature is the corresponding name of the property, method, or event that it references.
 
 Note that some controls may treat certain properties as hints.  For example, the `Dialog.DisplayMode` property can be used to attach a dialog to a parent window on platforms that support it.  Otherwise, it will display in a manner that is appropriate for the platform.
