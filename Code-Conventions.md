@@ -1,0 +1,34 @@
+This document is meant to help standardize the code conventions for the Eto project.
+
+General coding guidelines
+-------------------------
+
+The following general guidelines are used for Eto:
+
+- Use Tabs, not Spaces
+- Otherwise, follow Visual Studio default formatting rules
+
+In Xamarin Studio, the rules are set in the project files so that code written should follow these guidelines when formatted regardless of your default settings.
+
+Partially supported functionality
+---------------------------------
+
+Some features of Eto may only be supported on certain platforms.  In this case, feature detection should be used to determine if it is supported by the platform before using it.  This is especially true for mobile vs. desktop, where certain controls may or may not be present, or certain functions of controls.
+
+### Control support
+
+
+To determine if a control is supported, use `Generator.Supported<T>()` with the corresponding handler interface.  For example:
+
+	if (Generator.IsSupported<IMenuBar>())
+	{
+		var menu = new MenuBar();
+		// create menu
+		this.Menu = menu;
+	}
+
+### Feature support
+
+To determine if a control supports a certain feature, then it should provide a `FeatureIsSupported()` method, where Feature is the corresponding name of the property or method that it references.  
+
+Note that some controls may treat certain properties as hints.  For example, the `Dialog.DisplayMode` property can be used to attach a dialog to a parent window on platforms that support it.  Otherwise, it will display in a manner that is appropriate for the platform.
