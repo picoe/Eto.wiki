@@ -18,9 +18,9 @@ Some features of Eto may only be supported on certain platforms.  In this case, 
 ### Control support
 
 
-To determine if a control is supported, use `Generator.Supported<T>()` with the corresponding handler interface.  For example:
+To determine if a control is supported, use `Generator.Supports<T>()` with the corresponding handler interface.  For example:
 
-	if (Generator.IsSupported<IMenuBar>())
+	if (Generator.Supports<IMenuBar>())
 	{
 		var menu = new MenuBar();
 		// create menu
