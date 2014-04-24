@@ -12,4 +12,5 @@ Topics
 - [[Styling]] - How to apply platform-specific code to controls
 - [[Controls]] - List of all controls supported out of the box by Eto.Forms
 - [[Custom Platform Controls]] - How to create your own platform-specific custom controls
+- [[Code Conventions]] - Conventions for contributing to Eto
 
