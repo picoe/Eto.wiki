@@ -6,6 +6,7 @@ The standard controls are:
 
 * [[Button]] - Standard button with text
 * [[CheckBox]] - Check box with a label
+* [[ColorPicker]] - Pick a single color value
 * [[ComboBox]] - Drop down with a list of items
 * [[DateTimePicker]] - Control to enter a date and/or time
 * [[Drawable]] - Owner-drawn control using [[Graphics]] object
@@ -27,6 +28,7 @@ The standard controls are:
 * [[Scrollable]] - A scrollable container
 * [[SearchBox]] - A text box with search-box functionality
 * [[Slider]] - A horizontal or vertical slider to select a value from a range
+* [[Spinner]] - A spinner to show indeterminate progress in compact space
 * [[Splitter]] - Splits two panes horizontally or vertically
 * [[TabControl]] - Presents multiple TabPage containers which the user can select
 * [[TabPage]] - A single page of a TabControl
@@ -36,3 +38,13 @@ The standard controls are:
 * [[TreeView]] - A control to present nodes in a tree
 * [[TreeGridView]] - A TreeView with columns
 * [[WebView]] - Control to present a web page through a url or static HTML
+
+Dialogs
+=======
+
+* [[ColorDialog]] - Select a color
+* [[FontDialog]] - Choose a font and style
+* [[OpenFileDialog]] - Open an existing file or files matching a set of patterns
+* [[SaveFileDialog]] - Choose a file and format to save to
+* [[SelectFolderDialog]] - Select a folder
+* [[MessageBox]] - Show a standard message box with specific buttons
