@@ -39,8 +39,7 @@ The standard controls are:
 * [[TreeGridView]] - A TreeView with columns
 * [[WebView]] - Control to present a web page through a url or static HTML
 
-Dialogs
-=======
+### Dialogs
 
 * [[ColorDialog]] - Select a color
 * [[FontDialog]] - Choose a font and style
