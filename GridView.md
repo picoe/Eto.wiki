@@ -10,6 +10,7 @@ There are a number of available Cell handlers:
 When creating these, you should associate the Column they will be referencing either via index or property name.
 
 The DataStore can be filled by constructing a DataStoreCollection. You should provide an enumerable of indexed arrays.
+
 `var collection = new DataStoreCollection( new List<string[]>() { {"a","b","c"}, {"d","e","f"} } );`
 
 To load data into a GridView from a System.Data.DataTable (as commonly provided by SQL sources),
