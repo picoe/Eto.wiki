@@ -11,7 +11,7 @@ This tutorial will teach you how to create a simple ["Hello World"](http://en.wi
 				// sets the client (inner) size of the window for your content
 				this.ClientSize = new Size(600, 400);
 
-				this.Text = "Hello, Eto.Forms";
+				this.Title = "Hello, Eto.Forms";
 			}
 		}
 
