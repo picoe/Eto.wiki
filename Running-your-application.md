@@ -1,8 +1,8 @@
 To run your application, you will need to include one or more of the platform assemblies along with your executable.
 
-**For Windows:** Eto.dll and Eto.Platform.Wpf.dll and/or Eto.Platform.Windows.dll
+**For Windows:** Eto.dll and Eto.Wpf.dll and/or Eto.WinForms.dll
 
-**For Linux / Unix:** Eto.dll and Eto.Platform.Gtk.dll
+**For Linux / Unix:** Eto.dll and Eto.Gtk2.dll and/or Eto.Gtk3.dll
 
 **For OS X:** For OS X, you need to create an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle). You can use the [MacAppTemplate.app](https://github.com/picoe/Eto/tree/master/Resources) as a template for your app bundle, or use a MonoMac or Xamarin.Mac project in Xamarin Studio on OS X.
 	
@@ -13,7 +13,7 @@ When the user runs your app without doing so, they will be prompted to install m
 
 2. Copy your exe, and any support dll's into the *MyApp.app/Contents/MonoBundle* directory
 
-	*Note:* Make sure you include Eto.dll and Eto.Platform.Mac.dll
+	*Note:* Make sure you include Eto.dll and Eto.Mac.dll
 
 3. Modify **MyApp.app/Contents/Info.plist**, and change the *MonoBundleExecutable* to match your startup executable, and set your application's name and identifier.
 	
