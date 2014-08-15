@@ -4,12 +4,12 @@ This tutorial will teach you how to create a simple ["Hello World"](http://en.wi
 
 2. Create a new class for your main form:
 
-		class MyForm : Form
+		class MyForm : Eto.Forms.Form
 		{
 			public MyForm()
 			{
 				// sets the client (inner) size of the window for your content
-				this.ClientSize = new Size(600, 400);
+				this.ClientSize = new Eto.Drawing.Size(600, 400);
 
 				this.Title = "Hello, Eto.Forms";
 			}
@@ -17,7 +17,7 @@ This tutorial will teach you how to create a simple ["Hello World"](http://en.wi
 
 3. In your **main()** function, create an Application object and handle the Initialized event:
 
-		var app = new Application ();
+		var app = new Eto.Forms.Application ();
 		
 		app.Initialized += delegate {
 			// only create new controls/forms/etc during or after this event
