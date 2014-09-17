@@ -10,6 +10,7 @@ When troubleshooting errors in Eto.Forms, be sure to check the inner exception(s
 ### Problem: Newtonsoft.Json is clearly available, Eto.Json refuses to load it.
 **Exception thrown**: System.IO.FileLoadException: Could not load file or assembly 'Newtonsoft.Json, Version=4.5.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed' or one of its dependencies. The located assembly's manifest definition does not match the assembly reference.
 **Solution**: Use the following runtime redirect in your app.config file:
+
 `<runtime>
     <assemblyBinding xmlns="urn:schemas-microsoft-com:asm.v1">
         <dependentAssembly>
