@@ -10,7 +10,7 @@ Then, you should be able to use any Eto.Forms code!
 
 ## Using Eto.Forms controls within a native application
 
-To use an Eto.Forms control, you need to reference the platform assembly you are targeting (e.g Eto.WinForms.dll), which will provide a Control.ToNative() extension property, which returns the native control for the specified control:
+To use an Eto.Forms control as a child of a native control, you need to reference the platform assembly you are targeting (e.g Eto.WinForms.dll), which will provide a Control.ToNative() extension, which returns the native control for the specified control:
 
 ```
 // create eto control
@@ -21,7 +21,7 @@ System.Windows.Forms.Control myEtoControlAsWinForms = eto.ToNative(true); // tru
 
 // add native container to a native control
 var myWinFormsControl = new System.Windows.Forms.Panel();
-myEtoControlAsWinForms.DockMode = System.Windows.Forms.DockMode.Fill;
+myEtoControlAsWinForms.Dock = System.Windows.Forms.DockStyle.Fill;
 myWinFormsControl.Controls.Add(myEtoControlAsWinForms);
 
 ## Using native controls within Eto.Forms
