@@ -23,6 +23,7 @@ System.Windows.Forms.Control myEtoControlAsWinForms = eto.ToNative(true); // tru
 var myWinFormsControl = new System.Windows.Forms.Panel();
 myEtoControlAsWinForms.Dock = System.Windows.Forms.DockStyle.Fill;
 myWinFormsControl.Controls.Add(myEtoControlAsWinForms);
+```
 
 ## Using native controls within Eto.Forms
 
