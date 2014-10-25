@@ -12,7 +12,7 @@ Follow these steps:
 ```
 using System;
 using Eto.Forms;
-using Eto.Drawing
+using Eto.Drawing;
 
 namespace MyApp
 {
@@ -22,6 +22,7 @@ namespace MyApp
 		public MainForm()
 		{
 			Title = "Hello, Mac!";
+			Menu = new MenuBar(); // to get a standard OS X menu
 			ClientSize = new Size(200, 200);
 			Content = new Label { Text = "Your content" };
 		}
