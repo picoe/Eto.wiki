@@ -8,13 +8,25 @@ Follow these steps:
 	* **Eto.Mac.dll** (for MonoMac),
 	* **Eto.XamMac.dll** (for Xamarin.Mac classic),
 	* **Eto.XamMac2** (for Xamarin.Mac unified).
-4. Add a Program.cs to start your app, usually with the following:
+4. Add a Program.cs to start your app with the following:
 ```
 using System;
 using Eto.Forms;
+using Eto.Drawing
 
 namespace MyApp
 {
+	// this should usually be in a shared assembly
+	public class MainForm : Form
+	{
+		public MainForm()
+		{
+			Title = "Hello, Mac!";
+			ClientSize = new Size(200, 200);
+			Content = new Label { Text = "Your content" };
+		}
+	}
+
 	public static class Program
 	{
 		[STAThread]
@@ -26,6 +38,5 @@ namespace MyApp
 	}
 }
 ```
-5. Add or reference a shared assembly with your ```MainForm``` class
 
 Now, you should be able to run and debug your app within Xamarin Studio!
