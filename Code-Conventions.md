@@ -18,14 +18,24 @@ Some features of Eto may only be supported on certain platforms.  In this case, 
 ### Control support
 
 
-To determine if a control is supported, use `Generator.Supports<T>()` with the corresponding handler interface.  For example:
+To determine if a control is supported, use `Platform.Supports<T>()` with the corresponding control.  For example:
 
-	if (Generator.Supports<IMenuBar>())
+```
+using Eto.Forms;
+
+public class MyForm : Form
+{
+	public MyForm()
 	{
-		var menu = new MenuBar();
-		// create menu
-		this.Menu = menu;
+		if (Platform.Supports<MenuBar>())
+		{
+			var menu = new MenuBar();
+			// create menu
+			myForm.Menu = menu;
+		}
 	}
+}
+```
 
 ### Feature support
 
