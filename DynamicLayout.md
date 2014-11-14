@@ -1,6 +1,8 @@
-The DynamicLayout is the easiest and most flexible layout for Eto.Forms.  Internally, it uses [[TableLayout]] Panels to create its content. Unlike other layouts, the DynamicLayout can only be modified during creation.  Once generated, the controls cannot be moved or re-positioned like a [[TableLayout]] or [[PixelLayout]]
+The DynamicLayout is the most flexible layout for Eto.Forms.  Internally, it uses [[TableLayout]] Panels to create its content. Unlike other layouts, the DynamicLayout can only be modified during creation.  Once generated, the controls cannot be moved or re-positioned like a [[TableLayout]] or [[PixelLayout]]
 
 Controls in a dynamic layout can be positioned vertically and horizontally.  Each vertical set of controls can be aligned with controls in previous horizontal sections, giving a very easy way to build forms.
+
+Note that starting with v2.0, the [[TableLayout]] is the preferred layout to use.
 
 ## Example
 

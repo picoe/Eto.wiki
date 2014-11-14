@@ -5,19 +5,22 @@ Custom controls can either be composed entirely of Eto.Forms controls, which wou
 The standard controls are:
 
 * [[Button]] - Standard button with text
+* [[Calendar]] - Calendar control to pick a date or range of dates
 * [[CheckBox]] - Check box with a label
 * [[ColorPicker]] - Pick a single color value
-* [[ComboBox]] - Drop down with a list of items
+* [[ComboBox]] - Text entry with a drop down list of items
 * [[DateTimePicker]] - Control to enter a date and/or time
 * [[Drawable]] - Owner-drawn control using [[Graphics]] object
-* [[EnumComboBox]] - A simple way to create a combo box with values from an Enumeration
+* [[DropDown]] - Drop down with a list of items
+* [[EnumDropDown]] - A simple way to create a drop down with values from an Enumeration
 * [[EnumRadioButtonList]] - Manages a list of radio buttons from an Enumeration
 * [[GridView]] - A virtualized grid of data with editable cells
 * [[GroupBox]] - A panel with a border and optional title
 * [[ImageView]] - A view to display a single image
 * [[Label]] - Displays text
+* [[LinkButton]] - A simple label that acts like a button, similar to a hyperlink
 * [[ListBox]] - A scrollable list of items
-* [[ListControl]] - Base for ListBox, ComboBox, and other list-type controls
+* [[ListControl]] - Base for ListBox, DropDown, ComboBox, and other list-type controls
 * [[Navigation]] - (mobile) - A pane that can present multiple pages
 * [[NumericUpDown]] - Numeric control that allows the user to adjust the value with the mouse
 * [[Panel]] - A blank panel container to add other controls

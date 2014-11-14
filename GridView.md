@@ -11,22 +11,29 @@ When creating these, you should associate the Column they will be referencing ei
 
 The DataStore can be filled by constructing a DataStoreCollection. You should provide an enumerable of indexed arrays.
 
-`var collection = new DataStoreCollection( new List<string[]>() { {"a","b","c"}, {"d","e","f"} } );`
+`var collection = new DataStoreCollection(new List<string[]>() { {"a","b","c"}, {"d","e","f"} } );`
 
 To load data into a GridView from a System.Data.DataTable (as commonly provided by SQL sources),
 
-	var collection = new DataStoreCollection (dt.Rows.Cast<DataRow> ()
-		.Select (x => x.ItemArray.Select (y => y.ToString ()).ToArray()));
+	using System.Linq;
+	using Eto.Forms;
+	
+	var collection = dt.Rows.Cast<DataRow>()
+		.Select(x => x.ItemArray.Select(y => y.ToString()).ToArray()))
+		.ToList();
 
-	var grid = new GridView () {
+	var grid = new GridView()
+	{
 		DataStore = collection,
 		ShowCellBorders = true
 	};
 
 	int i = 0;
-	foreach (var col in dt.Columns.Cast<DataColumn>()) {
-		grid.Columns.Add (new GridColumn () { 
-			DataCell = new TextBoxCell (i++), 
+	foreach (var col in dt.Columns.Cast<DataColumn>())
+	{
+		grid.Columns.Add (new GridColumn
+		{ 
+			DataCell = new TextBoxCell(i++), 
 			HeaderText = col.ColumnName
 		});
 	}

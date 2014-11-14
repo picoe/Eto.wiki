@@ -3,12 +3,13 @@ To debug your application using a Mac platform in Xamarin Studio on OS X, you ne
 Follow these steps:
 
 1. Create a new *Empty* Xamarin.Mac or MonoMac application
-2. Modify the Info.plist file and set the "Main Interface" setting to blank
+2. Modify the ``Info.plist`` file and set the "Main Interface" setting to blank
 3. Add references to **Eto.dll** and one of the following:
 	* **Eto.Mac.dll** (for MonoMac),
 	* **Eto.XamMac.dll** (for Xamarin.Mac classic),
 	* **Eto.XamMac2** (for Xamarin.Mac unified).
 4. Add a Program.cs to start your app with the following:
+
 ```
 using System;
 using Eto.Forms;
