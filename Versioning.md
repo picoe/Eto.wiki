@@ -9,7 +9,7 @@ Eto.Forms uses the following versioning scheme:
 Branch       | Version      | File Version | Informational/Nuget
 ------------ | ------------ | ------------ | -------------------
 master-2.0   |  2.0.0.0     | 2.0.0.0      | 2.0.0
-develop-2.1  |  2.0.*       | 2.0.*        | 2.1.0.{build}-alpha
+develop-2.1  |  2.0.*       | 2.0.*        | 2.1.0-build{build}
 
 
 ### v2.1 stable, 2.2 in development
@@ -17,7 +17,7 @@ develop-2.1  |  2.0.*       | 2.0.*        | 2.1.0.{build}-alpha
 Branch       | Version      | File Version | Informational/Nuget
 ------------ | ------------ | ------------ | -------------------
 master-2.1   |  2.1.0.0     | 2.1.0.0      | 2.1.0         
-develop-2.2  |  2.1.*       | 2.0.*        | 2.2.0.{build}-alpha
+develop-2.2  |  2.1.*       | 2.0.*        | 2.2.0-build{build}
 
 
 ## Patches
@@ -27,9 +27,4 @@ Patches will be based off the master branch and increment the nuget patch number
 Branch       | Version      | File Version | Informational/Nuget
 ------------ | ------------ | ------------ | -------------------
 master-2.0.1 |  2.0.0.0     | 2.0.1.0      | 2.0.1
-develop-2.1  |  2.0.*       | 2.0.*        | 2.1.0.{build}-alpha
-
-
-## SemVer 2.0
-
-Once SemVer 2.0 is supported in nuget and is more prevalent, the CI builds will change from ```2.1.0.{build}-alpha``` to ```2.1.0-alpha.{build}```
+develop-2.1  |  2.0.*       | 2.0.*        | 2.1.0-alpha{build}
