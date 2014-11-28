@@ -6,7 +6,7 @@ To define space around the border of the table, use the ```Padding``` property t
 The ```TableLayout``` allows you to declaratively define a table layout, either via one of the constructors that take a set of ```TableRow``` objects, or via the ```Rows``` property. 
 Each ```TableRow``` can take an array of ```TableCell``` objects via its constructor or ```Cells``` property.  Each ```TableCell``` can only contain a single control.
 
-Instead of always having to create TableRow and TableCell objects directly, you can specify any ```Control``` class which will will convert implicitly.
+Instead of having to create TableRow and TableCell objects directly, you can specify any ```Control``` class which will convert implicitly.
 
 For example, the following three variations are identical:
 

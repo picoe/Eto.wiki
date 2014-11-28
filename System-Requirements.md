@@ -1,13 +1,15 @@
+These are the system requirements for developing/contributing to Eto.Forms.
+
 ## Windows
 
 On Windows, you can target WPF, WinRT, Windows Forms, and GTK.
 
-* Visual Studio 2013 (including Express for Windows Desktop or Community Edition)
-* For GTK: [GTK for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
+* Visual Studio 2013 (including [Express for Windows Desktop](http://go.microsoft.com/?linkid=9832280&clcid=0x409) or [Community Edition](http://visualstudio.com/free))
+* (optional) For GTK: [GTK for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
 
 ### Restrictions
 
-* Cannot build or run Xamarin.iOS applications
+* Cannot build or run Xamarin.iOS or Xamarin.Mac applications
 * Can build Cocoa/MonoMac applications, but cannot run them
 
 ## OS X
@@ -34,6 +36,6 @@ On Linux, you can target GTK
 
 ### Restrictions
 
-* Cannot build WPF, Xamarin.iOS, or Xamarin.Android applications
+* Cannot build WPF, Xamarin.iOS, Xamarin.Android, or Xamarin.Mac applications
 * Can build Cocoa/MonoMac applications, but not run them
 * Windows Forms applications can be built, but do not run properly due to bugs in mono's implementation
