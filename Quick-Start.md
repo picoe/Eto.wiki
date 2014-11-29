@@ -2,7 +2,7 @@ The easiest way to get started with Eto.Forms is to use the Visual Studio or Xam
 
 ## Visual Studio
 
-First, install the addin by following these steps:
+First, install the addin by following these steps (or download [here](https://visualstudiogallery.msdn.microsoft.com/469490d7-b7b0-41b6-a60f-630be148e494)):
 
 1. Open **Tools > Extensions and Updates**
 2. Select **Online > Visual Studio Gallery**
