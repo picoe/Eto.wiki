@@ -7,7 +7,7 @@ To run your application, you will need to include one or more of the platform as
 **For OS X:** For OS X, you need to create an [Application Bundle](http://en.wikipedia.org/wiki/Application_bundle). You can use the [MacAppTemplate.app](https://github.com/picoe/Eto/tree/master/Resources) as a template for your app bundle, or use a MonoMac or Xamarin.Mac project in Xamarin Studio on OS X.
 	
 Using [MacAppTemplate.app](https://github.com/picoe/Eto/tree/master/Resources) will require the user to install the [Mono Framework](http://www.go-mono.com/mono-downloads/) for your application to run.
-When the user runs your app without doing so, they will be prompted to install mono if it is not already installed. To do this:
+When the user runs your app, they will be prompted to install mono if it is not already installed. The [Eto.Platform.Mac.Template](https://www.nuget.org/packages/Eto.Platform.Mac.Template/) nuget package will create the .app bundle for you, however to do this manually follow these steps:
 
 1. Make a copy of the MacAppTemplate.app directory and it's contents. Name it after your app (e.g. **MyApp.app**)
 

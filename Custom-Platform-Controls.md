@@ -13,70 +13,78 @@ This is an example of creating a custom text box control.
 
 In your cross-platform library:
 	
-	// control to use in your eto.forms code
-	[Handler(typeof(IMyCustomControl))]
-	public class MyCustomControl : Control
-	{
-		IMyCustomControl Handler { get { return (IMyCustomControl)base.Handler; } }
+```C#
+// control to use in your eto.forms code
+[Handler(typeof(IMyCustomControl))]
+public class MyCustomControl : Control
+{
+	IMyCustomControl Handler { get { return (IMyCustomControl)base.Handler; } }
 
-		public string MyProperty
-		{
-			get { return Handler.MyProperty; }
-			set { Handler.MyProperty = value; }
-		}
-		
-		// interface to the platform implementations
-		public new interface IMyCustomControl : Control.IHandler
-		{
-			string MyProperty { get; set; }
-		}
+	public string MyProperty
+	{
+		get { return Handler.MyProperty; }
+		set { Handler.MyProperty = value; }
 	}
+	
+	// interface to the platform implementations
+	public new interface IMyCustomControl : Control.IHandler
+	{
+		string MyProperty { get; set; }
+	}
+}
+```
 
 	
 In your MonoMac platform assembly:
 
-	public class MyCustomControlHandler : MacControl<NSTextField, MyCustomControl, MyCustomControl.ICallback>, MyCustomControl.IMyCustomControl
+```C#
+public class MyCustomControlHandler : MacControl<NSTextField, MyCustomControl, MyCustomControl.ICallback>, MyCustomControl.IMyCustomControl
+{
+	public MyCustomControlHandler ()
 	{
-		public MyCustomControlHandler ()
-		{
-			this.Control = new NSTextField ();
-		}
-		
-		public string MyProperty
-		{
-			get { return this.Control.StringValue; }
-			set { this.Control.StringValue = value ?? string.Empty; }
-		}
+		this.Control = new NSTextField ();
 	}
+	
+	public string MyProperty
+	{
+		get { return this.Control.StringValue; }
+		set { this.Control.StringValue = value ?? string.Empty; }
+	}
+}
+```
 
 In your WPF assembly:
 
-	public class MyCustomControlHandler : WpfControl<Microsoft.Windows.Controls.TextBox, MyCustomControl, MyCustomControl.ICallback>, MyCustomControl.IMyCustomControl
+```C#
+public class MyCustomControlHandler : WpfControl<Microsoft.Windows.Controls.TextBox, MyCustomControl, MyCustomControl.ICallback>, MyCustomControl.IMyCustomControl
+{
+	public MyCustomControlHandler ()
 	{
-		public MyCustomControlHandler ()
-		{
-			this.Control = new Microsoft.Windows.Controls.TextBox ();
-		}
-		
-		public string MyProperty
-		{
-			get { return this.Control.Text; }
-			set { this.Control.Text = value; }
-		}
+		this.Control = new Microsoft.Windows.Controls.TextBox ();
 	}
+	
+	public string MyProperty
+	{
+		get { return this.Control.Text; }
+		set { this.Control.Text = value; }
+	}
+}
+```
 
 To register your new control, you must add it to the platform instance.  This can be done *before* creating your application in your main() method.
 
-	var platform = new Eto.Mac.Platform(); // mac platform
+```C#
+var platform = new Eto.Mac.Platform(); // mac platform
 
-	// to register your custom control handler, call this before using your class:
-	platform.Add<MyCustomControl.IMyCustomControl>(() => new MyCustomControlHandler());
+// to register your custom control handler, call this before using your class:
+platform.Add<MyCustomControl.IMyCustomControl>(() => new MyCustomControlHandler());
 
-	// create application object, and run
-	new Application(platform).Run(
-		new Form
-		{
-			Title = "Hello!",
-			Content = new MyCustomControl { MyProperty = "There" }
-		}		
-	);
+// create application object, and run
+new Application(platform).Run(
+	new Form
+	{
+		Title = "Hello!",
+		Content = new MyCustomControl { MyProperty = "There" }
+	}		
+);
+```

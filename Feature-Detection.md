@@ -1,18 +1,3 @@
-This document is meant to help standardize the code conventions for the Eto project.
-
-General coding guidelines
--------------------------
-
-The following general guidelines are used for Eto:
-
-- Use Tabs, not Spaces
-- Otherwise, follow Visual Studio default formatting rules
-
-In Xamarin Studio, the rules are set in the project files so that code written should follow these guidelines when formatted regardless of your default settings.
-
-Partially supported functionality
----------------------------------
-
 Some features of Eto may only be supported on certain platforms.  In this case, feature detection should be used to determine if it is supported by the platform before using it.  This is especially true for mobile vs. desktop, where certain controls may or may not be present, or certain functions of controls.
 
 ### Control support
@@ -20,7 +5,7 @@ Some features of Eto may only be supported on certain platforms.  In this case, 
 
 To determine if a control is supported, use `Platform.Supports<T>()` with the corresponding control.  For example:
 
-```
+```C#
 using Eto.Forms;
 
 public class MyForm : Form
