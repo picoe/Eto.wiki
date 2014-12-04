@@ -50,7 +50,7 @@ Notes:
 
 On Linux, you can target GTK#2 or GTK#3
 
-* [Mono 3.x](http://www.mono-project.com/download/)
+* [Mono 3.2.x or greater](http://www.mono-project.com/download/)
 * [MonoDevelop 5.x or greater](http://monodevelop.com)
 * For GTK#2: gtk-sharp2 (usually installed with MonoDevelop)
 
@@ -60,7 +60,7 @@ Notes:
 * Some distros have packages available for GTK#3, such as Ubuntu 14.04 or greater.
 * For Nuget packages to download properly on linux, you need to import the SSL root certificates using the `mozroots --import --sync` command.
 * Cannot build WPF, Xamarin.iOS, Xamarin.Android, or Xamarin.Mac applications
-* Can build MonoMac applications, but not run them
+* Can build and package MonoMac applications, but not run them
 * Windows Forms applications can be built, but do not run properly due to bugs in mono's implementation
 
 Building
@@ -68,11 +68,11 @@ Building
 
 To build with Xamarin Studio/Monodevelop (5.x+), or Visual Studio (2013+), you can use one of the solution files:
 
-* **Eto - net45.sln** - PCL Profile 259 for Eto.dll, and .NET 4.5 for platform dll's. Compatible with Mono 3.10 in linux, but cannot build.
+* **Eto - net45.sln** - PCL Profile 259 for Eto.dll, and .NET 4.5 for platform dll's.
 * **Eto - Android.sln** - Android build using PCL Profile 259 for Eto.dll
 * **Eto - iOS.sln** - iOS build using PCL Profile 259 for Eto.dll
-* **Eto - net40.sln** - .NET 4.0 version, compatible with mono 3.2.x to support popular linux distros
-* **Eto - Free.sln** - Same as Eto - net40.sln, but excludes Xamarin.Mac projects.
+* **Eto - net40.sln** - .NET 4.0 version, for development support on linux due to missing PCL reference assemblies.
+* **Eto - Free.sln** - Same as Eto - net45.sln, but excludes Xamarin.Mac projects.
 
 To build Eto.Forms and associated NuGet packages outside of your IDE, you can run the **Resources/package.sh** (mac) or **Resources\package.cmd** (windows) scripts.
 You can also pass a parameter to these scripts to set the new version.  E.g.
