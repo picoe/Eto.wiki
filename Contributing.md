@@ -16,54 +16,69 @@ For Visual Studio (and other editors), install the [Editor Config](http://editor
 System Requirements
 -------------------
 
-These are the system requirements for developing and/or contributing to Eto.Forms.
+These are the system requirements for developing and/or contributing to Eto.Forms. Note that these are not necessarily the same requirements for running Eto.Forms apps, which are outlined in [[Supported Platforms]].
 
 ### Windows
 
-On Windows, you can target WPF, WinRT, Windows Forms, and GTK.
+On Windows, you can target WPF, WinRT, Windows Forms, and GTK#2.
 
 * Visual Studio 2013 (including [Express for Windows Desktop](http://go.microsoft.com/?linkid=9832280&clcid=0x409) or [Community Edition](http://visualstudio.com/free))
-* (optional) For GTK: [GTK for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
+* (optional) For GTK#2: [GTK# for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
 
-Restrictions:
+Notes:
 
-* Cannot build or run Xamarin.iOS or Xamarin.Mac applications
-* Can build Cocoa/MonoMac applications, but cannot run them
+* Cannot build or run Xamarin.Mac applications
+* Can build/run Xamarin.iOS applications, with the purchase of Xamarin for Visual Studio (and a Mac).
+* Can build and package MonoMac applications, but cannot run them
 
 ### OS X
 
-On Mac OS X, you can target MonoMac, Xamarin.Mac and GTK.
+On Mac OS X, you can target MonoMac, Xamarin.Mac and GTK#2.
 
-* [Mono 3.x MDK/SDK](http://www.mono-project.com/download/)
+* [Mono 3.10 MDK/SDK](http://www.mono-project.com/download/)
 * [Xamarin Studio or Monodevelop 5.x or greater](http://monodevelop.com)
 * For iOS: [Xamarin.iOS](http://xamarin.com/platform)
 * For AppStore/Bundled Mac apps: [Xamarin.Mac](http://xamarin.com/platform)
 
-Restrictions:
+Notes:
 
+* If you have not downloaded/purchased **Xamarin.Mac**, you can use the **Eto - Free.sln** since Xamarin Studio won't allow you to load the net40 or net45 solutions without it (yet).
 * Cannot build or run WPF applications
 * Windows Forms applications can be built, but do not run properly due to bugs in mono's implementation
 
 ### Linux
 
-On Linux, you can target GTK
+On Linux, you can target GTK#2 or GTK#3
 
 * [Mono 3.x](http://www.mono-project.com/download/)
 * [MonoDevelop 5.x or greater](http://monodevelop.com)
-* For GTK: gtk-sharp (usually installed with MonoDevelop)
+* For GTK#2: gtk-sharp2 (usually installed with MonoDevelop)
 
-Restrictions:
+Notes:
 
+* Only **Eto - net40.sln** can be used for development on linux, as mono doesn't ship with the PCL reference assemblies required for the net45 build.
+* Some distros have packages available for GTK#3, such as Ubuntu 14.04 or greater.
 * Cannot build WPF, Xamarin.iOS, Xamarin.Android, or Xamarin.Mac applications
-* Can build Cocoa/MonoMac applications, but not run them
+* Can build MonoMac applications, but not run them
 * Windows Forms applications can be built, but do not run properly due to bugs in mono's implementation
 
 Building
 --------
 
-To build Eto.Forms and associated NuGet packages outside of your IDE, you can run the **Resources/package.sh** (linux/mac) or **Resources\package.cmd** (windows) scripts.  You can also pass a parameter to these scripts to set the new version.  E.g.
+To build with Xamarin Studio/Monodevelop (5.x+), or Visual Studio (2013+), you can use one of the solution files:
+
+* **Eto - net45.sln** - PCL Profile 259 for Eto.dll, and .NET 4.5 for platform dll's. Compatible with Mono 3.10 in linux, but cannot build.
+* **Eto - Android.sln** - Android build using PCL Profile 259 for Eto.dll
+* **Eto - iOS.sln** - iOS build using PCL Profile 259 for Eto.dll
+* **Eto - net40.sln** - .NET 4.0 version, compatible with mono 3.2.x to support popular linux distros
+* **Eto - Free.sln** - Same as Eto - net40.sln, but excludes Xamarin.Mac projects.
+
+To build Eto.Forms and associated NuGet packages outside of your IDE, you can run the **Resources/package.sh** (mac) or **Resources\package.cmd** (windows) scripts.
+You can also pass a parameter to these scripts to set the new version.  E.g.
 
 ``./package.sh 2.1.0`` or ``package.cmd 2.1.0``
+
+On linux, use `xbuild` with mono >= 3.10, or [`mdtool`](http://manpages.ubuntu.com/manpages/trusty/en/man1/mdtool.1.html) with mono < 3.10 on **Eto - net40.sln**. Mono on linux does not come with the PCL reference assemblies, so you cannot build the PCL version on linux.
 
 Pull Requests
 -------------
@@ -78,5 +93,4 @@ Contributing Guidelines
 1. **You agree to the licensing terms**
 
 	Eto.Forms is [BSD-3 Licensed](http://opensource.org/licenses/BSD-3-Clause). By sending a pull request, you agree to license your contributions by the same license.
-
 
