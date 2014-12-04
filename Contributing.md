@@ -23,7 +23,7 @@ These are the system requirements for developing and/or contributing to Eto.Form
 On Windows, you can target WPF, WinRT, Windows Forms, and GTK#2.
 
 * Visual Studio 2013 (including [Express for Windows Desktop](http://go.microsoft.com/?linkid=9832280&clcid=0x409) or [Community Edition](http://visualstudio.com/free))
-* (optional) For GTK#2: [GTK# for Microsoft .NET](http://www.go-mono.com/mono-downloads/download.html)
+* (optional) For GTK#2: [GTK# for Microsoft .NET](http://www.mono-project.com/download/#download-win)
 
 Notes:
 
@@ -94,4 +94,3 @@ Contributing Guidelines
 1. **You agree to the licensing terms**
 
 	Eto.Forms is [BSD-3 Licensed](http://opensource.org/licenses/BSD-3-Clause). By sending a pull request, you agree to license your contributions by the same license.
-
