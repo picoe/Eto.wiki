@@ -58,6 +58,7 @@ Notes:
 
 * Only **Eto - net40.sln** can be used for development on linux, as mono doesn't ship with the PCL reference assemblies required for the net45 build.
 * Some distros have packages available for GTK#3, such as Ubuntu 14.04 or greater.
+* For Nuget packages to download properly on linux, you need to import the SSL root certificates using the `mozroots --import --sync` command.
 * Cannot build WPF, Xamarin.iOS, Xamarin.Android, or Xamarin.Mac applications
 * Can build MonoMac applications, but not run them
 * Windows Forms applications can be built, but do not run properly due to bugs in mono's implementation
