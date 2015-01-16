@@ -28,6 +28,7 @@ The standard controls are:
 * [[ProgressBar]] - Show progress of long running tasks
 * [[RadioButton]] - Used in a group of radio buttons to allow user to select from values
 * [[RadioButtonList]] - Manages a list of radio buttons
+* [[RichTextArea]] - Multi-line text area with rich text formatting
 * [[Scrollable]] - A scrollable container
 * [[SearchBox]] - A text box with search-box functionality
 * [[Slider]] - A horizontal or vertical slider to select a value from a range
