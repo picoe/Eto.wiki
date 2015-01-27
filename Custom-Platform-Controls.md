@@ -2,7 +2,7 @@ Eto.Forms comes with many standard controls, however sometimes you may want to m
 
 Custom platform controls can have implementations for each platform, and are implemented exactly the way standard Eto.Forms controls are. You can either extend an existing control and provide a custom handler for each platform, or create a completely custom control.
 
-All supportable Eto.Forms control handlers are registered through the ``Platform`` object.  When creating a new Eto.Forms control (custom or not), the ``Platform`` looks up the control handler via it's interface type specified in the ``HandlerAttribute``.
+All supportable Eto.Forms control handlers are registered through the ``Platform`` object.  When creating a new Eto.Forms control (custom or not), the ``Platform`` looks up the control handler via its interface type specified in the ``HandlerAttribute``.
 
 The drawback of creating custom platform controls is that you have to create a handler implementation of the control for each platform you wish to use it with.
 
