@@ -19,3 +19,12 @@ When troubleshooting errors in Eto.Forms, be sure to check the inner exception(s
             </dependentAssembly>
         </assemblyBinding>
     </runtime>
+
+### Problem: My MonoMac/Xamarin.Mac project compiles, but quits immediately
+This is usually caused when you have something set for the `NSMainNibFile` setting in your `Info.plist` file.  It is by default set to *MainMenu*.  To fix this, set it to blank.  In Xamarin Studio:
+
+1. Double click on the Info.plist file
+2. Set the **Main Interface** box to blank
+3. Save and run your application again.
+
+You can also follow [[these directions|Running & Debugging a Mac application in Xamarin Studio]] to create a new MonoMac/Xamarin.Mac project.
