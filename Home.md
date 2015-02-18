@@ -10,7 +10,7 @@ Topics
 - [[Tutorials]] - Learn how to use Eto.Forms with step by step examples
 - [[Containers]] - The different containers to position controls on the form
 - [[Controls]] - List of all controls supported out of the box by Eto.Forms
-- [[Styling]] - How to apply platform-specific code to controls
+- [[Styling]] - How to apply platform-specific or common code to controls
 - [[Custom Platform Controls]] - How to create your own platform-specific custom controls
 - [[Embedding Eto.Forms|Embedding Eto.Forms in an existing application]] - How to embed Eto.Forms in an existing native application.
 - [API Documentation](http://www.nudoq.org/#!/Projects/Eto) - API documentation for Eto
