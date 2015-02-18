@@ -1,4 +1,4 @@
-Styling allows you to have platform-specific code applied to controls.  The framework allows you to easily separate the non-platform specific Eto.Forms code from the platform-specific code, usually in different assemblies.
+Styling allows you to have platform-specific or common code applied to controls.  The framework allows you to easily separate the non-platform specific Eto.Forms code from the platform-specific code, usually in different assemblies.
 
 This also allows you to add custom platform-specific controls to your UI, but it is recommended to create Eto.Forms [[Custom Controls|Custom Platform Controls]] to allow interaction with the platform-specific code.
 
