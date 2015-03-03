@@ -21,6 +21,7 @@ The standard controls are:
 * [[LinkButton]] - A simple label that acts like a button, similar to a hyperlink
 * [[ListBox]] - A scrollable list of items
 * [[ListControl]] - Base for ListBox, DropDown, ComboBox, and other list-type controls
+* [[MaskedTextBox]] - TextBox for variable or fixed length masks
 * [[Navigation]] - (mobile) - A pane that can present multiple pages
 * [[NumericUpDown]] - Numeric control that allows the user to adjust the value with the mouse
 * [[Panel]] - A blank panel container to add other controls
