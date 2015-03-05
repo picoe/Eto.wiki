@@ -13,6 +13,6 @@ Topics
 - [[Styling]] - How to apply platform-specific or common code to controls
 - [[Custom Platform Controls]] - How to create your own platform-specific custom controls
 - [[Embedding Eto.Forms|Embedding Eto.Forms in an existing application]] - How to embed Eto.Forms in an existing native application.
-- [API Documentation](http://www.nudoq.org/#!/Projects/Eto) - API documentation for Eto
+- [API Documentation](http://api.etoforms.picoe.ca) - API documentation for Eto
 - [[Troubleshooting & Common Problems]] - Something not working right? start here.
 - [[Contributing]] - Guide for contributing to the project
