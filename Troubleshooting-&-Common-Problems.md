@@ -28,3 +28,6 @@ This is usually caused when you have something set for the `NSMainNibFile` setti
 3. Save and run your application again.
 
 You can also follow [[these directions|Running & Debugging a Mac application in Xamarin Studio]] to create a new MonoMac/Xamarin.Mac project.
+
+### Problem: When distributing an OS X app to users, the application quits with the message "The operation couldn’t be completed. (OSStatus error -67062.)"
+This is caused because you are archiving the .app bundle on your Mac, which will include the __MACOS folder in the archive to set file permissions, etc.  You must create a .zip archive without the __MACOS folder by zipping on Windows, or following [these instructions](http://stackoverflow.com/questions/10924236/mac-zip-compress-without-macosx-folder) on OS X.
