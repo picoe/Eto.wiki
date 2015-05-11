@@ -31,7 +31,7 @@ There are a few helper methods that provide a way to organize your layout:
 
 ### ```TableLayout.AutoSized()``` 
 
-This method creates a new table that auto-sizes your control in its container.  This creates extra space to the right and bottom to fill the container.
+This method creates a new table that auto-sizes your control in its container.  This creates extra space to the right and bottom to fill the container.  You can also center the control by setting the centered parameter to true.
 
 Example:
 
@@ -41,10 +41,6 @@ Example:
 			TableLayout.AutoSized(new DropDown { Items = { "Item 1", "Item 2" })
 		)
 	);
-
-### ```TableLayout.Centered()```
-
-Centers the control in its container.
 
 ### ```TableLayout.Horizontal()```
 
