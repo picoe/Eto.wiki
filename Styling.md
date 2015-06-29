@@ -11,22 +11,25 @@ This example shows how to change the highlight style of a listview for MonoMac/C
 
 In your Eto.Forms UI code:
 
-	var mylist = new ListBox { Style = "main-list" };
-
+```C#
+var mylist = new ListBox { Style = "main-list" };
+```
 In your OS X app (usually called before the application starts):
 
-	Eto.Style.Add<ListBoxHandler>("main-list", handler => {
-		handler.Control.SelectionHighlightStyle = NSTableViewSelectionHighlightStyle.SourceList;
-	});
-	
+```C#
+Eto.Style.Add<ListBoxHandler>("main-list", handler => {
+	handler.Control.SelectionHighlightStyle = NSTableViewSelectionHighlightStyle.SourceList;
+});
+```	
 	
 You can also apply styles for any control without any native code:
 
-	Eto.Style.Add<TableLayout>("padded-table", table => {
-		table.Padding = new Padding(10);
-		table.Spacing = new Size(5, 5);
-	});
+```C#
+Eto.Style.Add<TableLayout>("padded-table", table => {
+	table.Padding = new Padding(10);
+	table.Spacing = new Size(5, 5);
+});
 	
-	// will automatically get the padding & spacing applied
-	var myTable = new TableLayout { Style = "padded-table" };
-	
+// will automatically get the padding & spacing applied
+var myTable = new TableLayout { Style = "padded-table" };
+```
