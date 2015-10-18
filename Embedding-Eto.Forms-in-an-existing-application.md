@@ -1,4 +1,6 @@
-Eto.Forms makes it easy to either embed Eto.Forms controls in an existing application or embed native controls within Eto.Forms.  Helper extension methods are provided in the Eto.Forms namespace such as ToNative() (to convert an Eto.Forms control to a native control) and ToEto() (to convert a native control to an Eto.Forms control) when you reference the platform assembly directly (such as Eto.WinForms, Eto.Mac, etc).
+Eto.Forms makes it easy to either embed Eto.Forms controls in an existing application or embed native controls within Eto.Forms.  
+
+Helper extension methods are provided in the Eto.Forms namespace such as `myEtoControl.ToNative()` to convert an Eto.Forms control to a native control, and `myNativeControl.ToEto()` to convert a native control to an Eto.Forms control.  These extension methods are available when you reference the platform assembly directly, such as **Eto.WinForms**, **Eto.Mac**, etc.
 
 ## Using Eto.Forms controls within a native application
 
