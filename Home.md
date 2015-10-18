@@ -12,7 +12,7 @@ Topics
 - [[Controls]] - List of all controls supported out of the box by Eto.Forms
 - [[Styling]] - How to apply platform-specific or common code to controls
 - [[Custom Platform Controls]] - How to create your own platform-specific custom controls
-- [[Embedding Eto.Forms|Embedding Eto.Forms in an existing application]] - How to embed Eto.Forms in an existing native application.
+- [[Embedding Eto.Forms|Embedding Eto.Forms in an existing application]] - How to embed Eto.Forms in an existing native application or vice versa.
 - [API Documentation](http://api.etoforms.picoe.ca) - API documentation for Eto
 - [[Troubleshooting & Common Problems]] - Something not working right? start here.
 - [[Contributing]] - Guide for contributing to the project
