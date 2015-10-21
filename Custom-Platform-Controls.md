@@ -56,7 +56,7 @@ public class MyCustomControlHandler : MacControl<NSTextField, MyCustomControl, M
 In your WPF assembly:
 
 ```C#
-public class MyCustomControlHandler : WpfControl<Microsoft.Windows.Controls.TextBox, MyCustomControl, MyCustomControl.ICallback>, MyCustomControl.IMyCustomControl
+public class MyCustomControlHandler : WpfControl<System.Windows.Controls.TextBox, MyCustomControl, MyCustomControl.ICallback>, MyCustomControl.IMyCustomControl
 {
 	public MyCustomControlHandler ()
 	{
