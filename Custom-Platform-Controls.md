@@ -60,7 +60,7 @@ public class MyCustomControlHandler : WpfControl<System.Windows.Controls.TextBox
 {
 	public MyCustomControlHandler ()
 	{
-		this.Control = new Microsoft.Windows.Controls.TextBox ();
+		this.Control = new System.Windows.Controls.TextBox ();
 	}
 	
 	public string MyProperty
