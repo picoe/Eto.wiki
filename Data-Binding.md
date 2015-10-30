@@ -12,7 +12,7 @@ There are two main types of bindings in Eto.Forms.  A Direct binding can get or 
 
 **Indirect bindings** are used when binding column values of a GridView, ListBox, ComboBox, etc.  The binding will retrieve the value from each object of the Control's DataStore.  These are also used for MVVM bindings.
 
-## Propety Binding Helpers
+## Property Binding Helpers
 
 Eto.Forms supports binding to any property of a control, however most UI controls have a particular value that the user modifies.  For example, `TextBox.Text`, `DropDown.SelectedValue`, `NumericUpDown.Value`, etc.
 
