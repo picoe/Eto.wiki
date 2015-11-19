@@ -17,7 +17,7 @@ develop-2.1  |  2.0.*       | 2.0.*        | 2.1.0-build{build}
 Branch       | Version      | File Version | Informational/Nuget
 ------------ | ------------ | ------------ | -------------------
 master-2.1   |  2.1.0.0     | 2.1.0.0      | 2.1.0         
-develop-2.2  |  2.1.*       | 2.0.*        | 2.2.0-build{build}
+develop-2.2  |  2.1.*       | 2.1.*        | 2.2.0-build{build}
 
 
 ## Patches
