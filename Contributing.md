@@ -22,7 +22,7 @@ These are the system requirements for developing and/or contributing to Eto.Form
 
 On Windows, you can target WPF, WinRT, Windows Forms, and GTK#2.
 
-* Visual Studio 2013 (including [Express for Windows Desktop](http://www.visualstudio.com/products/visual-studio-express-vs) or [Community Edition](http://visualstudio.com/free))
+* Visual Studio 2015 (including [Express for Windows Desktop](http://www.visualstudio.com/products/visual-studio-express-vs) or [Community Edition](http://visualstudio.com/free))
 * (optional) For GTK#2: [GTK# for Microsoft .NET](http://www.mono-project.com/download/#download-win)
 
 Notes:
