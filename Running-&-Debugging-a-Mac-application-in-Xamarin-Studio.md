@@ -2,7 +2,10 @@ To debug your application using a Mac platform in Xamarin Studio on OS X, you ne
 
 Follow these steps:
 
-1. Create a new *Empty* Xamarin.Mac or MonoMac application
+1. Create a new *Empty* Xamarin.Mac or MonoMac application.
+
+  **Note:** XS 6.0 doesn't have an empty Xamarin.Mac project template, so you can just create a new application and delete all files in the project except for Program.cs and Info.plist.
+
 2. Modify the ``Info.plist`` file and set the "Main Interface" setting to blank (also named "Main nib file name" or "NSMainNibFile" if editing as source).
 3. Using nuget, add only _one_ of the following packages: 
 	* **[Eto.Platform.Mac](https://www.nuget.org/packages/Eto.Platform.Mac/)** (for MonoMac),
