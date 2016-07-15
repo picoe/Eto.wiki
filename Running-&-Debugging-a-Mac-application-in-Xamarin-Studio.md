@@ -4,10 +4,15 @@ Follow these steps:
 
 1. Create a new *Empty* Xamarin.Mac or MonoMac application
 2. Modify the ``Info.plist`` file and set the "Main Interface" setting to blank (also named "Main nib file name" or "NSMainNibFile" if editing as source).
-3. Add references to **Eto.dll** and one of the following:
+3. Using nuget, add only _one_ of the following packages: 
+	* **[Eto.Platform.Mac](https://www.nuget.org/packages/Eto.Platform.Mac/)** (for MonoMac),
+	* **[Eto.Platform.XamMac](https://www.nuget.org/packages/Eto.Platform.XamMac/)** (for Xamarin.Mac classic),
+	* **[Eto.Platform.XamMac2](https://www.nuget.org/packages/Eto.Platform.XamMac2/)** (for Xamarin.Mac unified).
+
+  Otherwise, add references to **Eto.dll** and one of the following:
 	* **Eto.Mac.dll** (for MonoMac),
 	* **Eto.XamMac.dll** (for Xamarin.Mac classic),
-	* **Eto.XamMac2** (for Xamarin.Mac unified).
+	* **Eto.XamMac2.dll** (for Xamarin.Mac unified).
 4. Add a Program.cs to start your app with the following:
 
 	```C#
