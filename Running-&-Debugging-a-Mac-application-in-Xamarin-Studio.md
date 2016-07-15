@@ -42,8 +42,12 @@ Follow these steps:
 			[STAThread]
 			public static void Main(string[] args)
 			{
+
+				// note that in Eto.Forms 2.2 auto-detection of the platform does not work for XamMac/XamMac2, so you need to pass the platform ID to the application constructor
+				var platform = Eto.Platforms.XamMac2; // or Eto.Platforms.XamMac or Eto.Platforms.Mac
+
 				// MainForm is usually from a shared assembly
-				new Application().Run(new MainForm());
+				new Application(platform).Run(new MainForm());
 			}
 		}
 	}
