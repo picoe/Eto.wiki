@@ -53,6 +53,7 @@ On Linux, you can target GTK#2 or GTK#3
 * [Mono 3.2.x or greater](http://www.mono-project.com/download/)
 * [MonoDevelop 5.x or greater](http://monodevelop.com)
 * For GTK#2: **gtk-sharp2** (usually installed with MonoDevelop)
+* For GTK#3: **gtk-sharp3**
 * To compile net45, you must install the **referencesassemblies-pcl** package from the [mono repository](http://www.mono-project.com/download/#download-lin)
 
 Notes:
