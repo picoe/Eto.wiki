@@ -18,7 +18,7 @@ Now you can easily create a new project:
 4. Enter the name of your new project, and click **OK**
 
 
-## Xamarin Studio / Monodevelop 5
+## Xamarin Studio / Monodevelop 6.x
 
 First, install the addin by following these steps:
 
