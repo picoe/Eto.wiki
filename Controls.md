@@ -48,7 +48,7 @@ The standard controls are:
 
 * [Form](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Form.htm) - A modeless window
 * [Dialog](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Dialog.htm) - A modal dialog with no result value
-* [Dialog<T>](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Dialog_1.htm) - A modal dialog with a custom result value
+* [Dialog&lt;T&gt;](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Dialog_1.htm) - A modal dialog with a custom result value
 
 ### Dialogs
 
