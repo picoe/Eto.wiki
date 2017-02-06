@@ -44,6 +44,12 @@ The standard controls are:
 * [TreeGridView](http://api.etoforms.picoe.ca/html/T_Eto_Forms_TreeGridView.htm) - A TreeView with columns
 * [WebView](http://api.etoforms.picoe.ca/html/T_Eto_Forms_WebView.htm) - Control to present a web page through a url or static HTML
 
+### Windows
+
+* [Form](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Form.htm) - A modeless window
+* [Dialog](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Dialog.htm) - A modal dialog with no result value
+* [Dialog<T>](http://api.etoforms.picoe.ca/html/T_Eto_Forms_Dialog_1.htm) - A modal dialog with a custom result value
+
 ### Dialogs
 
 * [ColorDialog](http://api.etoforms.picoe.ca/html/T_Eto_Forms_ColorDialog.htm) - Select a color
@@ -52,3 +58,4 @@ The standard controls are:
 * [SaveFileDialog](http://api.etoforms.picoe.ca/html/T_Eto_Forms_SaveFileDialog.htm) - Choose a file and format to save to
 * [SelectFolderDialog](http://api.etoforms.picoe.ca/html/T_Eto_Forms_SelectFolderDialog.htm) - Select a folder
 * [MessageBox](http://api.etoforms.picoe.ca/html/T_Eto_Forms_MessageBox.htm) - Show a standard message box with specific buttons
+
