@@ -2,8 +2,6 @@ The DynamicLayout is the most flexible layout for Eto.Forms.  Internally, it use
 
 Controls in a dynamic layout can be positioned vertically and horizontally.  Each vertical set of controls can be aligned with controls in previous horizontal sections, giving a very easy way to build forms.
 
-Note that starting with v2.0, the [[TableLayout]] is the preferred layout to use.
-
 ## Example
 
 This example creates a top section with two columns (one for the field label, and the other for the data entry), and a second section that has three columns (a spacer and two buttons aligned to the right).
