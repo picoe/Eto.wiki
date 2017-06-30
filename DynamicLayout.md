@@ -7,7 +7,7 @@ Controls in a dynamic layout can be positioned vertically and horizontally.  Eac
 This example creates a top section with two columns (one for the field label, and the other for the data entry), and a second section that has three columns (a spacer and two buttons aligned to the right).
 
 ```C#
-var layout = new DynamicLayout(this);
+var layout = new DynamicLayout();
 
 layout.BeginVertical (); // create a fields section
 layout.BeginHorizontal ();
@@ -33,7 +33,7 @@ layout.EndVertical ();
 Or, in short form:
 
 ```C#
-var layout = new DynamicLayout(this);
+var layout = new DynamicLayout();
 
 layout.BeginVertical (); // fields section
 layout.AddRow (new Label { Text = "Field 1" }, new TextBox ());
