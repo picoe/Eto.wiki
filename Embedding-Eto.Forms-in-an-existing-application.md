@@ -56,4 +56,4 @@ Eto.Forms.Control myWinFormsControlAsEto = myWinFormsControl.ToEto();
 
 ## Samples
 
-Full samples of how to do both types of integration are provided in the [Samples folder](https://github.com/picoe/Eto/tree/develop/Samples).
+Full samples of how to do both types of integration are provided in the [Samples folder](https://github.com/picoe/Eto/tree/develop/samples).
