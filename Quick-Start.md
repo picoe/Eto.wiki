@@ -1,35 +1,37 @@
 The easiest way to get started with Eto.Forms is to use the Visual Studio or Xamarin Studio addins. These addins provide a way to create new Eto.Forms projects very easily, either using a portable library or shared project for your UI.
 
-## Visual Studio 2013, Update 4+
+## Visual Studio 2017.5
 
-Make sure you have installed the latest [Visual Studio update](http://go.microsoft.com/fwlink/?LinkId=510314).  Then, install the addin by following these steps (or download [here](https://visualstudiogallery.msdn.microsoft.com/e03d90d4-c468-43df-aeb9-9d69d4095f81)):
+Make sure you have installed the latest Visual Studio updates.  Then, install the addin by following these steps (or download [here](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoFormsVisualStudioAddin)):
 
 1. Open **Tools > Extensions and Updates**
-2. Select **Online > Visual Studio Gallery**
+2. Select **Online > Visual Studio Marketplace**
 3. In the search box, type ``Eto.Forms``
-4. Click **Download** under the **Eto.Forms Visual Studio Addin** result
-5. Click **Install**
+4. Select **Eto.Forms Visual Studio Addin** and click **Download**
+5. Restart Visual Studio to install the extension.
 
 Now you can easily create a new project:
 
 1. Open **File > New > Project**
-2. Select **Templates > Visual C# > Eto.Forms**
-3. Choose one of the project types
-4. Enter the name of your new project, and click **OK**
+2. Select **Visual C#/F# > Eto.Forms > Eto.Forms Application**
+3. Enter the name of your new project, and click **OK**
+4. Select options such as single or separate launcher, code/xaml/json/preview, then click **OK**
 
 
-## Xamarin Studio / Monodevelop 6.x
+## Visual Studio for Mac / MonoDevelop 7.3+
 
 First, install the addin by following these steps:
 
-1. Open **Tools > Addin Manager** (Linux/Windows), or **Xamarin Studio > Add-in Manager** (Mac)
-2. Click on the **Gallery** tab
-3. Click **Refresh**
-4. Select the **Eto.Forms > Eto.Forms project Templates** addin, then click **Install...**
+1. Download the latest Eto.Addin.MonoDevelop.mpack from [here](https://github.com/picoe/Eto/releases).
+2. Open **Tools > Extensions...** (Linux/Windows), or **Visual Studio > Extensions...** (Mac)
+2. Click **Install from File**
+3. Select the .mpack file and click OK.
+4. Restart Visual Studio for Mac / MonoDevelop
 
 Now you can easily create a new project:
 
 1. Open **File > New > Solution**
-2. Select **C# > Eto.Forms**
-3. Choose one of the project types
-4. Enter the name of your new project, and click **OK**
+2. Select **Cross Platform > Eto App** and Click **OK**
+3. Enter the name of your new project, and click **OK**
+4. Select options such as single or separate launcher, code/xaml/json/preview, then click **OK**
+5. Uncheck 'Create subdirectory for project' if you want the project(s) to be created directly under the solution file, then click 'OK'
