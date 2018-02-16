@@ -7,7 +7,7 @@ Eto.Forms makes dealing with these exceptions very easy.
 
 ## Command vs. ToolItem & MenuItem
 
-In Eto.Forms, you can create your toolbars and menus directly using the ``ToolItem`` and ``MenuItem`` subclasses. However, you can also use [Commands](https://github.com/picoe/Eto/blob/develop/Source/Eto/Forms/Command.cs) to create them instead. This has a few advantages:
+In Eto.Forms, you can create your toolbars and menus directly using the ``ToolItem`` and ``MenuItem`` subclasses. However, you can also use [Commands](https://github.com/picoe/Eto/blob/develop/src/Eto/Forms/Command.cs) to create them instead. This has a few advantages:
 
 * Command code is separated from menu or toolbar button UI
 * You can share the same command between the menu and toolbar
