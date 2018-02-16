@@ -22,16 +22,16 @@ Now you can easily create a new project:
 
 First, install the addin by following these steps:
 
-1. Download the latest Eto.Addin.MonoDevelop.mpack from [here](https://github.com/picoe/Eto/releases).
+1. Download the latest `Eto.Addin.MonoDevelop.mpack` from [here](https://github.com/picoe/Eto/releases).
 2. Open **Tools > Extensions...** (Linux/Windows), or **Visual Studio > Extensions...** (Mac)
-2. Click **Install from File**
-3. Select the .mpack file and click OK.
+2. Click **Install from file...**
+3. Select the .mpack file and click **Open**
+4. Click **Install** to install the addin
 4. Restart Visual Studio for Mac / MonoDevelop
 
 Now you can easily create a new project:
 
-1. Open **File > New > Solution**
-2. Select **Cross Platform > Eto App** and Click **OK**
-3. Enter the name of your new project, and click **OK**
-4. Select options such as single or separate launcher, code/xaml/json/preview, then click **OK**
-5. Uncheck 'Create subdirectory for project' if you want the project(s) to be created directly under the solution file, then click 'OK'
+1. Open **File > New Solution...**
+2. Select **Multiplatform > App > Eto App** and Click **Next**
+3. Enter the name of your new project, select options such as single or separate launcher, code/xaml/json/preview, then click **Next**
+4. Uncheck **Create a project directory within the solution directory** if you want the project(s) to be created directly under the solution file, then click **Create**
