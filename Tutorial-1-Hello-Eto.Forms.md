@@ -33,6 +33,6 @@ This tutorial will teach you how to create a simple ["Hello World"](http://en.wi
 	```
 
 - [C# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/CSharp/Tutorial1/Main.cs)
-- [F# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/FSharp/Tutorial1/Main.fs)
+- [F# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/FSharp/Tutorial1/Program.fs)
 
 Next: [[Tutorial 2 Menus & Toolbars]]
