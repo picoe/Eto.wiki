@@ -15,5 +15,5 @@ Topics
 - [[Custom Platform Controls]] - How to create your own platform-specific custom controls
 - [[Embedding Eto.Forms|Embedding Eto.Forms in an existing application]] - How to embed Eto.Forms in an existing native application or vice versa.
 - [API Documentation](http://api.etoforms.picoe.ca) - API documentation for Eto
-- [[Troubleshooting & Common Problems]] - Something not working right? start here.
+- [[Troubleshooting and Common Problems]] - Something not working right? start here.
 - [[Contributing]] - Guide for contributing to the project
