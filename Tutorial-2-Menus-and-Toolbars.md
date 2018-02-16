@@ -122,6 +122,7 @@ In this tutorial, we will start from [[Tutorial 1 Hello Eto.Forms]].
 	};
 	```
 
-[Source Code](https://github.com/picoe/Eto/blob/develop/Samples/Tutorials/Tutorial2/Main.cs)
+- [C# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/CSharp/Tutorial2/Main.cs)
+- [F# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/FSharp/Tutorial2/Program.fs)
 
 Next: [[Tutorial 3 Table Layout]]
