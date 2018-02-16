@@ -35,3 +35,13 @@ Now you can easily create a new project:
 2. Select **Multiplatform > App > Eto App** and Click **Next**
 3. Enter the name of your new project, select options such as single or separate launcher, code/xaml/json/preview, then click **Next**
 4. Uncheck **Create a project directory within the solution directory** if you want the project(s) to be created directly under the solution file, then click **Create**
+
+## dotnet new
+
+With the [dotnet core sdk](https://www.microsoft.com/net/download/macos) installed, run the following from the command line:
+
+```bash
+> dotnet new -i "Eto.Forms.Templates::*"
+> dotnet new etoapp --help  # shows project creation options
+> dotnet new etoapp -sln -xm -m xaml  # create a project with .sln file, separate Xamarin.Mac project, and xaml definition
+```
