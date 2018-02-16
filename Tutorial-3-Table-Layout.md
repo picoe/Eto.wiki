@@ -90,4 +90,5 @@ Content = new TableLayout
 };
 ```
 
-[Source Code](https://github.com/picoe/Eto/blob/develop/Samples/Tutorials/Tutorial3/Main.cs)
+- [C# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/CSharp/Tutorial3/Main.cs)
+- [F# Source](https://github.com/picoe/Eto/blob/develop/samples/Tutorials/FSharp/Tutorial3/Program.fs)
