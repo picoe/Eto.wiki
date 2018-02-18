@@ -6,5 +6,5 @@
 - [Custom Platform Controls](Custom-Platform-Controls "How to create your own platform-specific custom controls")
 - [Embedding Eto.Forms](Embedding-Eto.Forms-in-an-existing-application "How to embed Eto.Forms in an existing native application")
 - [API Documentation](http://api.etoforms.picoe.ca "API documentation for Eto")
-- [Troubleshooting & Common Problems](Troubleshooting-%26-Common-Problems "Something not working right? start here")
+- [Troubleshooting and Common Problems](Troubleshooting-and-Common-Problems "Something not working right? start here")
 - [Contributing](Contributing "Guide for contributing to the project")
