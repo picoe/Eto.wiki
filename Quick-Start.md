@@ -1,8 +1,8 @@
 The easiest way to get started with Eto.Forms is to use the Visual Studio or Xamarin Studio addins. These addins provide a way to create new Eto.Forms projects very easily, either using a portable library or shared project for your UI.
 
-## Visual Studio 2017.5
+## Visual Studio 2017
 
-Make sure you have installed the latest Visual Studio updates.  Then, install the addin by following these steps (or download [here](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoFormsVisualStudioAddin)):
+Make sure you have installed the latest Visual Studio updates (15.5+ required!).  Then, install the addin by following these steps (or download [here](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoFormsVisualStudioAddin)):
 
 1. Open **Tools > Extensions and Updates**
 2. Select **Online > Visual Studio Marketplace**
