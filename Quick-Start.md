@@ -1,4 +1,4 @@
-The easiest way to get started with Eto.Forms is to use the Visual Studio or Xamarin Studio addins. These addins provide a way to create new Eto.Forms projects very easily, either using a portable library or shared project for your UI.
+The easiest way to get started with Eto.Forms is to use the Visual Studio or Xamarin Studio addins. These addins provide a way to create new Eto.Forms projects very easily, either with a single launcher or separate launchers per platform.
 
 ## Visual Studio 2017
 
