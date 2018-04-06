@@ -44,4 +44,6 @@ With the [dotnet core sdk](https://www.microsoft.com/net/download/macos) install
 > dotnet new -i "Eto.Forms.Templates::*"
 > dotnet new etoapp --help  # shows project creation options
 > dotnet new etoapp -sln -xm -m xaml  # create a project with .sln file, separate Xamarin.Mac project, and xaml definition
+> nuget restore  # dotnet restore doesn't restore packages.config which some (but not all) projects use
+> msbuild # dotnet build does not support CodeTaskFactory
 ```
