@@ -75,15 +75,14 @@ This example shows how you can create a table with 2 columns and 3 rows
 		Spacing = new Size(5, 5), // spacing between each cell
 		Rows =
 		{
-			new TableRow(new Label { Text = "First Row" }, new TextBox()),
-			new TableRow(new Label { Text = "Second Row" }, new ListBox()),
-			new TableRow(
-				new Label { Text = "Third Row" }, 
-				TableLayout.AutoSized(new DropDown { Items = { "Item 1", "Item 2" }
-			),
-			null
+			new TableRow(new Label {Text = "First Row"}, new TextBox()),
+		    new TableRow(new Label {Text = "Second Row"}, new ListBox()),
+		    new TableRow(
+				new Label {Text = "Third Row"},
+		        TableLayout.AutoSized(new DropDown {Items = {"Item 1", "Item 2"}},null)
+				)
 		}
-	}
+	};
 
 
 Notes:
