@@ -76,11 +76,12 @@ This example shows how you can create a table with 2 columns and 3 rows
 		Rows =
 		{
 			new TableRow(new Label {Text = "First Row"}, new TextBox()),
-		    new TableRow(new Label {Text = "Second Row"}, new ListBox()),
-		    new TableRow(
+			new TableRow(new Label {Text = "Second Row"}, new ListBox()),
+			new TableRow(
 				new Label {Text = "Third Row"},
-		        TableLayout.AutoSized(new DropDown {Items = {"Item 1", "Item 2"}},null)
-				)
+				TableLayout.AutoSized(new DropDown {Items = {"Item 1", "Item 2"}})
+			),
+			null
 		}
 	};
 
