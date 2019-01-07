@@ -132,3 +132,9 @@ This example shows how to scale different rows/columns
 			),
 		}
 	}
+
+Here's a breakdown of what the above is doing:
+
+1. `new TableCell(new TextBox(), true)` makes the middle column expand/contract to the available width of the form, by passing `true` to the constructor (which sets `TableCell.ScaleWidth` to `true`).
+2. `ScaleHeight = true` makes the 2nd row expand/contract to the available height of the form.
+3. `TableLayout.AutoSized(new DropDown())` makes it so the drop down sizes itself to its contents and will not expand to the width of the column it is contained in.
