@@ -21,9 +21,13 @@ For example, the following three variations are identical:
 	
 ## Scaling
 
-Each row or column in a ```TableLayout``` can be scaled to fit the height/width of the remaining space for the table.  If none are specified, the **last** row or column will automatically be scaled, as all controls must fill the space of its container.
+Each row or column in a ```TableLayout``` can be scaled so that the controls expand to fit the height or width of the remaining space for the table.  If none are specified, the **last** row or column will automatically be scaled, as all controls must fill the space of its container.
 
-To easily define an empty space that scales, you can specify ```null``` for either a ```TableRow``` or ```TableCell```.
+To specify that a _row_ should scale (expand/contract with the height of the form) other than the last row, set `TableRow.ScaleHeight` to `true`.  E.g. `new TableRow { ScaleHeight = true, Cells = { myCell, myControl, etc } }`
+
+To specify that a _column_ should scale (expand/contract with the width of the form) other than the last column, set `TableCell.ScaleWidth` to `true`.  E.g. `new TableCell { ScaleWidth = true, Control = myControl }`, or `new TableCell(myControl, true)`
+
+To easily define an empty space that scales, you can specify `null` for either a `TableRow` or `TableCell` when defining your table.  E.g. `new TableLayout { Rows = { topRow, null, bottomRow } }` or `new TableRow { Cells = { controlOnLeft, null, controlOnRight }`
 
 
 ## Helpers
