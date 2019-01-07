@@ -10,24 +10,41 @@ Instead of having to create TableRow and TableCell objects directly, you can spe
 
 For example, the following three variations are identical:
 
-	var layout = new TableLayout(new Label(), new TextBox());
+```c#
+var layout = new TableLayout(new Label(), new TextBox());
 	
-	var layout = new TableLayout { Rows = { new Label(), new TextBox() } };
+var layout = new TableLayout { Rows = { new Label(), new TextBox() } };
 	
-	var layout = new TableLayout();
-	layout.Rows.Add(new TableRow(new TableCell(new Label())));
-	layout.Rows.Add(new TableRow(new TableCell(new TextBox())));
-	
+var layout = new TableLayout();
+layout.Rows.Add(new TableRow(new TableCell(new Label())));
+layout.Rows.Add(new TableRow(new TableCell(new TextBox())));
+```
 	
 ## Scaling
 
 Each row or column in a ```TableLayout``` can be scaled so that the controls expand to fit the height or width of the remaining space for the table.  If none are specified, the **last** row or column will automatically be scaled, as all controls must fill the space of its container.
 
-To specify that a _row_ should scale (expand/contract with the height of the form) other than the last row, set `TableRow.ScaleHeight` to `true`.  E.g. `new TableRow { ScaleHeight = true, Cells = { myCell, myControl, etc } }`
+To specify that a _row_ should scale (expand/contract with the height of the form) other than the last row, set `TableRow.ScaleHeight` to `true`:
 
-To specify that a _column_ should scale (expand/contract with the width of the form) other than the last column, set `TableCell.ScaleWidth` to `true`.  E.g. `new TableCell { ScaleWidth = true, Control = myControl }`, or `new TableCell(myControl, true)`
+```c#
+new TableRow { ScaleHeight = true, Cells = { myCell, myControl, etc } }
+```
 
-To easily define an empty space that scales, you can specify `null` for either a `TableRow` or `TableCell` when defining your table.  E.g. `new TableLayout { Rows = { topRow, null, bottomRow } }` or `new TableRow { Cells = { controlOnLeft, null, controlOnRight }`
+To specify that a _column_ should scale (expand/contract with the width of the form) other than the last column, set `TableCell.ScaleWidth` to `true`:
+
+```c#
+new TableCell { ScaleWidth = true, Control = myControl }
+// or 
+new TableCell(myControl, true)
+```
+
+To easily define an empty space that scales, you can specify `null` for either a `TableRow` or `TableCell` when defining your table:
+
+```c#
+new TableLayout { Rows = { topRow, null, bottomRow } } 
+// or
+new TableRow { Cells = { controlOnLeft, null, controlOnRight }
+```
 
 
 ## Helpers
@@ -39,56 +56,61 @@ This method creates a new table that auto-sizes your control in its container.  
 
 Example:
 
-	var layout = new TableLayout(
-		new TableRow(
-			new Label { Text = "Auto-Sized drop down" },
-			TableLayout.AutoSized(new DropDown { Items = { "Item 1", "Item 2" })
-		)
-	);
+```c#
+var layout = new TableLayout(
+	new TableRow(
+		new Label { Text = "Auto-Sized drop down" },
+		TableLayout.AutoSized(new DropDown { Items = { "Item 1", "Item 2" })
+	)
+);
+```
 
 ### ```TableLayout.Horizontal()```
 
 Creates a new table with the specified cells in a new row.  This is equivalent to:
 
-	new TableLayout(new TableRow(cells));
+```c#
+new TableLayout(new TableRow(cells));
+```
 
 ## Example 1
 
 This example shows how you can create a table with 2 columns and 3 rows
 
-	// This creates a layout like this:
-	//
-	//  (auto sized)  (expands to container's width)
-	//  ----------------------------------------------
-	// | First Row  | [Text Box                     ] |
-	// |------------|---------------------------------|
-	// | Second Row | [                             ] |
-	// |            | [List Box                     ] |
-	// |            | [                             ] |
-	// |------------|---------------------------------|
-	// | Third Row  | [Drop Down]                     |
-	// |------------|---------------------------------|
-	// | <empty>    | <empty>                         | expands to
-	// |            |                                 | container's
-	// |            |                                 | height
-	//  ----------------------------------------------
+```c#
+// This creates a layout like this:
+//
+//  (auto sized)  (expands to container's width)
+//  ----------------------------------------------
+// | First Row  | [Text Box                     ] |
+// |------------|---------------------------------|
+// | Second Row | [                             ] |
+// |            | [List Box                     ] |
+// |            | [                             ] |
+// |------------|---------------------------------|
+// | Third Row  | [Drop Down]                     |
+// |------------|---------------------------------|
+// | <empty>    | <empty>                         | expands to
+// |            |                                 | container's
+// |            |                                 | height
+//  ----------------------------------------------
 
-	var layout = new TableLayout
+var layout = new TableLayout
+{
+	Padding = new Padding(10), // padding around cells
+	Spacing = new Size(5, 5), // spacing between each cell
+	Rows =
 	{
-		Padding = new Padding(10), // padding around cells
-		Spacing = new Size(5, 5), // spacing between each cell
-		Rows =
-		{
-			new TableRow(new Label {Text = "First Row"}, new TextBox()),
-			new TableRow(new Label {Text = "Second Row"}, new ListBox()),
-			new TableRow(
-				new Label {Text = "Third Row"},
-				TableLayout.AutoSized(new DropDown {Items = {"Item 1", "Item 2"}})
-			),
-			null
-		}
-	};
-
+		new TableRow(new Label {Text = "First Row"}, new TextBox()),
+		new TableRow(new Label {Text = "Second Row"}, new ListBox()),
+		new TableRow(
+			new Label {Text = "Third Row"},
+			TableLayout.AutoSized(new DropDown {Items = {"Item 1", "Item 2"}})
+		),
+		null
+	}
+};
+```
 
 Notes:
 
@@ -99,43 +121,45 @@ Notes:
 
 This example shows how to scale different rows/columns
 
-	// This creates a layout like this:
-	//
-	//  (auto sized)  (expands to container's width)  (auto sized)
-	//  ---------------------------------------------------------
-	// | First Row  | [Text Box                     ] | [Button] |
-	// |------------|---------------------------------|----------|
-	// | Second Row | [                             ] |          | expands to
-	// |            | [List Box                     ] |          | container's
-	// |            | [                             ] |          | height
-	// |------------|---------------------------------|----------|
-	// | Third Row  | [Drop Down]                     |          |
-	//  ---------------------------------------------------------
+```c#
+// This creates a layout like this:
+//
+//  (auto sized)  (expands to container's width)  (auto sized)
+//  ---------------------------------------------------------
+// | First Row  | [Text Box                     ] | [Button] |
+// |------------|---------------------------------|----------|
+// | Second Row | [                             ] |          | expands to
+// |            | [List Box                     ] |          | container's
+// |            | [                             ] |          | height
+// |------------|---------------------------------|----------|
+// | Third Row  | [Drop Down]                     |          |
+//  ---------------------------------------------------------
 
-	var layout = new TableLayout
+var layout = new TableLayout
+{
+	Padding = new Padding(10), // padding around cells
+	Spacing = new Size(5, 5), // spacing between each cell
+	Rows =
 	{
-		Padding = new Padding(10), // padding around cells
-		Spacing = new Size(5, 5), // spacing between each cell
-		Rows =
-		{
-			new TableRow(
-				new Label { Text = "First Row" }, 
-				new TableCell(new TextBox(), true), 
-				new Button { Text = "Button" }
-			),
-			new TableRow {
-				ScaleHeight = true,
-				Cells = {
-					new Label { Text = "Third Row" }, 
-					new ListBox()
-				}
-			},
-			new TableRow(
-				new Label { Text = "Second Row" }, 
-				TableLayout.AutoSized(new DropDown())
-			),
-		}
+		new TableRow(
+			new Label { Text = "First Row" }, 
+			new TableCell(new TextBox(), true), 
+			new Button { Text = "Button" }
+		),
+		new TableRow {
+			ScaleHeight = true,
+			Cells = {
+				new Label { Text = "Third Row" }, 
+				new ListBox()
+			}
+		},
+		new TableRow(
+			new Label { Text = "Second Row" }, 
+			TableLayout.AutoSized(new DropDown())
+		),
 	}
+}
+```
 
 Here's a breakdown of what the above is doing:
 
