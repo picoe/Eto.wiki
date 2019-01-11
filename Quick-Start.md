@@ -27,7 +27,7 @@ First, install the addin by following these steps:
 2. Click **Install from file...**
 3. Select the .mpack file and click **Open**
 4. Click **Install** to install the addin
-4. Restart Visual Studio for Mac / MonoDevelop
+5. Restart Visual Studio for Mac / MonoDevelop
 
 Now you can easily create a new project:
 
@@ -35,6 +35,8 @@ Now you can easily create a new project:
 2. Select **Multiplatform > App > Eto App** and Click **Next**
 3. Enter the name of your new project, select options such as single or separate launcher, code/xaml/json/preview, then click **Next**
 4. Uncheck **Create a project directory within the solution directory** if you want the project(s) to be created directly under the solution file, then click **Create**
+
+**Note** You must also install the latest version [Xcode](https://developer.apple.com/xcode/) if you want to use the Xamarin.Mac platform.
 
 ## dotnet new
 
