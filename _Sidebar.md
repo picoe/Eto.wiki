@@ -5,6 +5,7 @@
 - [Styling](Styling "How to apply platform-specific or common code to controls")
 - [Custom Platform Controls](Custom-Platform-Controls "How to create your own platform-specific custom controls")
 - [Embedding Eto.Forms](Embedding-Eto.Forms-in-an-existing-application "How to embed Eto.Forms in an existing native application")
+- [Xaml Tips and Tricks](Xaml-Tips-And-Tricks "Tips for using Eto with xaml")
 - [API Documentation](http://api.etoforms.picoe.ca "API documentation for Eto")
 - [Troubleshooting and Common Problems](Troubleshooting-and-Common-Problems "Something not working right? start here")
 - [Contributing](Contributing "Guide for contributing to the project")
