@@ -34,3 +34,6 @@ This is caused because you are archiving the .app bundle on your Mac, which will
 
 ### Problem: GTK# v2 app is not running on windows.
 This can happen sometimes when the paths aren't set up correctly by the GTK#2 installer, and is not a problem with Eto.Forms.  Uninstalling then re-installing GTK# v2 (from [here](http://www.mono-project.com/download/#download-win)) and rebooting your machine usually works.  See [here](https://github.com/picoe/Eto/issues/442) for details if you want to get around this issue.
+
+### Problem: I'd like to run Gtk on Windows or Mac.
+See [this wiki page](How to run Gtk platform on Windows, Linux, and Mac.)
