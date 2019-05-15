@@ -1,6 +1,6 @@
 Container controls act as a control and can be added as a child to any other container. The layout controls supported are:
 
-- [Panel](https://github.com/picoe/Eto/blob/develop/Source/Eto/Forms/Controls/Panel.cs) - Controls that subclass ``Panel``, such as ``Window``, ``GroupBox``, ``Scrollable``, etc allow you to specify a single child Content control
+- [Panel](https://github.com/picoe/Eto/blob/develop/src/Eto/Forms/Controls/Panel.cs) - Controls that subclass ``Panel``, such as ``Window``, ``GroupBox``, ``Scrollable``, etc allow you to specify a single child Content control
 - [[TableLayout]] - Similar to how an HTML table works, with a single control per cell
 - [[PixelLayout]] - Specify X,Y co-ordinates for the position of each control (from Upper-Left)
 - [[DynamicLayout]] - Dynamic hierarchical horizontal and vertical layout
