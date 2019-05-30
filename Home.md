@@ -1,24 +1,19 @@
 About
 -----
 
-Lara is a lightweight cross-platform C# library for Web UI development with DOM manipulation and server-side rendering.
-
-The purpose of Lara is to give you full control of the HTML document tree from the server in C#.
-
-Lara avoids page reloads by buffering the changes made on the server and flushing them to the client after each event's execution.
+The Eto.Forms Framework is a cross-platform User Interface framework that uses the native user interface toolkit on each platform. The primary goal of this framework is to provide a way to share common UI code, while having a native experience on each platform.
 
 Topics
 ------
 
-(documentation under construction)
-
-- Hello World sample application
-- The IPage interface
-- Publishing pages
-- Editing the object document model
-- Subscribing to events
-- Using LaraBuilder to edit using a chained notation
-- Publishing static content (e.g. styles, images)
-- Brief introduction to await/async programming
-- Including and executing external JavaScript
-- Using Bootstrap to simplify styling
+- [[Quick Start]] - Get up and running with Eto.Forms
+- [[Tutorials]] - Learn how to use Eto.Forms with step by step examples
+- [[Containers]] - The different containers to position controls on the form
+- [[Controls]] - List of all controls supported out of the box by Eto.Forms
+- [[Data Binding]] - How to use data binding and MVVM with Eto.Forms controls.
+- [[Styling]] - How to apply platform-specific or common code to controls
+- [[Custom Platform Controls]] - How to create your own platform-specific custom controls
+- [[Embedding Eto.Forms|Embedding Eto.Forms in an existing application]] - How to embed Eto.Forms in an existing native application or vice versa.
+- [API Documentation](http://api.etoforms.picoe.ca) - API documentation for Eto
+- [[Troubleshooting and Common Problems]] - Something not working right? start here.
+- [[Contributing]] - Guide for contributing to the project
