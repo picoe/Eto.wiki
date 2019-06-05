@@ -20,7 +20,31 @@ When troubleshooting errors in Eto.Forms, be sure to check the inner exception(s
         </assemblyBinding>
     </runtime>
 
-### Problem: My MonoMac/Xamarin.Mac project compiles, but quits immediately
+### Problem: The .app bundle application compiled on Windows does not run on Mac
+This is usually because the executable bit is not set on the executable file within the .app bundle.  Since windows file systems (NTFS, usually) do not support executable bits like *nix file systems, this information is lost.
+
+To fix this, you can set the executable bit after copying the .app bundle like so:
+
+```
+chmod +x MyApplication.Desktop.app/Contents/MacOS/MyApplication.Desktop
+```
+
+Another way to copy it over is to .zip the .app bundle up on Windows, then unzip it on macOS. macOS will properly set the executable bit when extracting the .zip file.
+
+### Problem: My Mac application doesn't run from the command line
+To run an .app bundle on macOS you cannot use mono at the command line to run it, you must run the native executable to launch the application using MonoMac or Xamarin.Mac, or use open. The native executable is within the `Contents/MacOS` folder in the .app bundle. E.g. from Terminal:
+
+```
+./MyApplication.Desktop.app/Contents/MacOS/MyApplication.Desktop
+```
+
+or
+
+```
+open MyApplication.Desktop.app
+```
+
+### Problem: My Xamarin.Mac project compiles, but quits immediately
 This is usually caused when you have something set for the `NSMainNibFile` setting in your `Info.plist` file.  It is by default set to *MainMenu*.  To fix this, set it to blank.  In Xamarin Studio:
 
 1. Double click on the Info.plist file
