@@ -11,4 +11,6 @@ When you want to use images in your xaml (.xeto) or other embedded resources, yo
 ```xml
 <ImageView Image="{Resource MyAssembly.Path.To.Image.png, MyAssembly}" />
 ```
-note: you can omit the assembly at the end if your code behind class is in the same assembly.
+The resource file path should be provided in the same format returned by ```Assembly.GetManifestResourceNames()```.
+
+Note: You can omit the assembly at the end if your code behind class is in the same assembly.
