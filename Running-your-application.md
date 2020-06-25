@@ -11,11 +11,16 @@ To run your application, you will need to include one or more of the platform nu
 
 **For macOS:** 
 
-- [Eto.Platform.Mac](https://www.nuget.org/packages/Eto.Platform.Mac/): 32-bit, requires mono to be installed
-- [Eto.Platform.Mac64](https://www.nuget.org/packages/Eto.Platform.Mac64/): 64-bit, requires mono to be installed (recommended)
-- [Eto.Platform.XamMac](https://www.nuget.org/packages/Eto.Platform.XamMac/): For Xamarin.Mac classic projects
+- [Eto.Platform.Mac64](https://www.nuget.org/packages/Eto.Platform.Mac64/): 64-bit via MonoMac (recommended)
 - [Eto.Platform.XamMac2](https://www.nuget.org/packages/Eto.Platform.XamMac2/): For Xamarin.Mac unified mobile or full projects (recommended)
 
-The Eto.Platform.Mac and Eto.Platform.Mac64 nuget packages will create an .app bundle (or folder) in the project output directory, even when built on non-mac platforms. When the user runs your app on macOS, they will be prompted to install mono if it is not already installed. 
+The Eto.Platform.Mac64 nuget package will create an .app bundle (or folder) in the project output directory, even when built on non-mac platforms. In release builds it will bundle mono or .NET Core, which you can override using `<MacBundleMono>` or `<MacBundleDotNet>` properties in your .csproj, which allows the application to run without installing any dependencies. Note that if you build on Windows then copy to macOS you need to perform the following steps after copying:
 
-If you use a [Xamarin.Mac](http://xamarin.com) project, you can bundle the mono framework inside the .app, so that your users can just run the app directly without installing any dependencies.  However, it can only be built on a Mac using VS for Mac.  This is required if you want your app to be published on the Mac App Store.
+```bash
+> chmod +x YourApp.app/Contents/MacOS/YourApp # set the executable bit
+> xattr -c YourApp.app # Clear the extended attributes of the .app
+```
+
+If you use a [Xamarin.Mac](http://xamarin.com) project, it automatically bundles the mono framework inside the .app as well.  However, it can only be built on a Mac using VS for Mac.  This is required if you want your app to be published on the Mac App Store.
+
+To distribute your app for macOS (even without publishing to the App Store), you need to code sign and notarize your application, otherwise your users will need to execute the `xattr -c` command above on macOS Catalina 10.15 or later.
