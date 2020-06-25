@@ -1,51 +1,52 @@
 The easiest way to get started with Eto.Forms is to use the Visual Studio or Xamarin Studio addins. These addins provide a way to create new Eto.Forms projects very easily, either with a single launcher or separate launchers per platform.
 
-## Visual Studio 2017
+## Visual Studio 2019
 
-Make sure you have installed the latest Visual Studio updates (15.5+ required!).  Then, install the addin by following these steps (or download [here](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoFormsVisualStudioAddin)):
+Make sure you have installed the latest Visual Studio updates.  Then, install the extension by following these steps (or download [here](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoFormsVisualStudioAddin)):
 
-1. Open **Tools > Extensions and Updates**
+1. Open **Extensions > Manage Extensions**
 2. Select **Online > Visual Studio Marketplace**
 3. In the search box, type ``Eto.Forms``
 4. Select **Eto.Forms Visual Studio Addin** and click **Download**
 5. Restart Visual Studio to install the extension.
 
-Now you can easily create a new project:
-
-1. Open **File > New > Project**
-2. Select **Visual C#/F# > Eto.Forms > Eto.Forms Application**
-3. Enter the name of your new project, and click **OK**
-4. Select options such as single or separate launcher, code/xaml/json/preview, then click **OK**
+Now you can easily create a new project using the **Eto.Forms Application** template.
 
 
-## Visual Studio for Mac / MonoDevelop 7.3+
+## Visual Studio for Mac 8.6+
 
-First, install the addin by following these steps:
+First, install the extension by following these steps:
 
 1. Download the latest `Eto.Addin.MonoDevelop.mpack` from [here](https://github.com/picoe/Eto/releases).
-2. Open **Tools > Extensions...** (Linux/Windows), or **Visual Studio > Extensions...** (Mac)
+2. Open **Visual Studio > Extensions...** (Mac)
 2. Click **Install from file...**
 3. Select the .mpack file and click **Open**
-4. Click **Install** to install the addin
-5. Restart Visual Studio for Mac / MonoDevelop
+4. Click **Install** to install the extension
+5. Restart Visual Studio for Mac
 
-Now you can easily create a new project:
-
-1. Open **File > New Solution...**
-2. Select **Multiplatform > App > Eto App** and Click **Next**
-3. Enter the name of your new project, select options such as single or separate launcher, code/xaml/json/preview, then click **Next**
-4. Uncheck **Create a project directory within the solution directory** if you want the project(s) to be created directly under the solution file, then click **Create**
+Now you can easily create a new project using the **Multiplatform > App > Eto.Forms > Application** template.
 
 **Note** You must also install the latest version [Xcode](https://developer.apple.com/xcode/) if you want to use the Xamarin.Mac platform.
 
 ## dotnet new
 
-With the [dotnet core sdk](https://www.microsoft.com/net/download/macos) installed, run the following from the command line:
+With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run the following from the command line:
 
 ```bash
 > dotnet new -i "Eto.Forms.Templates::*"
 > dotnet new etoapp --help  # shows project creation options
-> dotnet new etoapp -sln -xm -m xaml  # create a project with .sln file, separate Xamarin.Mac project, and xaml definition
-> nuget restore  # dotnet restore doesn't restore packages.config which some (but not all) projects use
-> msbuild # dotnet build does not support CodeTaskFactory
+> mkdir MyApp
+> cd MyApp
+> dotnet new etoapp -m xaml  # create a project xaml definitions
+> dotnet build MyApp.Mac/MyApp.Mac.csproj
+> dotnet build MyApp.Wpf/MyApp.Wpf.csproj
+> dotnet build MyApp.Gtk/MyApp.Gtk.csproj
 ```
+
+**Note** you currently cannot build .NET Core based WPF or WinForms apps on non-windows platforms.  Instead, you can build each of the .csproj's directly or create solution configurations for each platform.
+
+## VS Code
+
+VS Code is a great alternative to using VS 2019 or VS for Mac and supports .NET Core and mono debugging.
+
+For Eto.Mac targets, you need to set the "program" variable to the executable within the .app bundle, something like `${workspaceFolder}/MyApp.Mac/bin/Debug/netcoreapp3.1/MyApp.Mac.app/Contents/MacOS/MyApp.Mac`
