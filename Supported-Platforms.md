@@ -1,34 +1,39 @@
 These are the supported *runtime* plaforms. For the requirments for developing with Eto.Forms, see [[Contributing]].
 
-### Windows
+### Windows 7 or greater
 
-Windows 7 or greater using:
+#### .NET Core 3.x or greater:
+* Eto.Wpf: Windows Presentation Foundation (WPF)
+* Eto.WinForms: WinForms with System.Drawing
+* Eto.Direct2D: WinForms with Direct2D drawing
+* Eto.Gtk: Gtk+ 3.20 or greater
 
-* Windows Presentation Foundation (WPF)
-* WinForms (with or without Direct2D drawing)
-* GTK# 2.12 or greater
+#### .NET Framework 4.5 or greater:
+* Eto.Gtk2: Gtk# 2.12 or greater
 
-### OS X
+### macOS 10.9 or greater
 
-Mac OS X 10.7 or greater using:
+#### .NET Core 3.x:
+* Eto.Mac64: MonoMac (included with Eto)
+* Eto.Gtk: Gtk+ 3.20 or greater
 
-* MonoMac (requires Mono runtime 3.10)
-* Xamarin.Mac (classic & unified)
-* GTK# 2.12 or greater
+#### Mono 6.x:
+* Eto.Mac64: MonoMac (included with Eto)
+* Eto.XamMac2: Xamarin.Mac
+* Eto.Gtk: Gtk+ 3.20 or greater
+* Eto.Gtk2: Gtk# 2.12 or greater
+
 
 ### Linux
 
-Any popular distro of linux, with Mono 3.2 or greater using:
+Any popular distro of linux using:
 
-* GTK# 2.12 or greater
-* GTK# 3.x
+#### .NET Core 3.x
+* Eto.Gtk: Gtk+ 3.20 or greater
 
-### iOS
-
-iOS 8 or greater using:
-
-* Xamarin.iOS (classic)
-
+#### Mono 5.4
+* Eto.Gtk: Gtk+ 3.20 or greater
+* Eto.Gtk2: Gtk# 2.12 or greater
 
 ## Other platforms
 
