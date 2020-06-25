@@ -9,6 +9,10 @@ These are the supported *runtime* plaforms. For the requirments for developing w
 * Eto.Gtk: Gtk+ 3.20 or greater
 
 #### .NET Framework 4.5 or greater:
+* Eto.Wpf: Windows Presentation Foundation (WPF)
+* Eto.WinForms: WinForms with System.Drawing
+* Eto.Direct2D: WinForms with Direct2D drawing
+* Eto.Gtk: Gtk+ 3.20 or greater
 * Eto.Gtk2: Gtk# 2.12 or greater
 
 ### macOS 10.9 or greater
