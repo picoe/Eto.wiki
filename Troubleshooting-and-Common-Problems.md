@@ -23,16 +23,15 @@ When troubleshooting errors in Eto.Forms, be sure to check the inner exception(s
 ### Problem: The .app bundle application compiled on Windows does not run on Mac
 This is usually because the executable bit is not set on the executable file within the .app bundle.  Since windows file systems (NTFS, usually) do not support executable bits like *nix file systems, this information is lost.
 
-To fix this, you can set the executable bit after copying the .app bundle like so:
+To fix this, you can set the executable bit after copying the .app bundle, and clear any attributes:
 
 ```
 chmod +x MyApplication.Desktop.app/Contents/MacOS/MyApplication.Desktop
+xattr -c MyApplication.Desktop.app
 ```
 
-Another way to copy it over is to .zip the .app bundle up on Windows, then unzip it on macOS. macOS will properly set the executable bit when extracting the .zip file.
-
 ### Problem: My Mac application doesn't run from the command line
-To run an .app bundle on macOS you cannot use mono at the command line to run it, you must run the native executable to launch the application using MonoMac or Xamarin.Mac, or use open. The native executable is within the `Contents/MacOS` folder in the .app bundle. E.g. from Terminal:
+To run an .app bundle on macOS you cannot use mono or dotnet at the command line to run it, you must run the native executable to launch the application using MonoMac or Xamarin.Mac, or use open. The native executable is within the `Contents/MacOS` folder in the .app bundle. E.g. from Terminal:
 
 ```
 ./MyApplication.Desktop.app/Contents/MacOS/MyApplication.Desktop
