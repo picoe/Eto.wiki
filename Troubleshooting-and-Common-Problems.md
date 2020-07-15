@@ -1,6 +1,5 @@
 When troubleshooting errors in Eto.Forms, be sure to check the inner exception(s).  You can do this by adding `$exception.GetBaseException()` to the watch window after an exception is thrown.
 
-
 ### Problem: WPF platform does not run, but other platforms do  
 **Exception thrown**: Eto.HandlerInvalidException: Could not create instance of type Eto.Forms.IForm  
 **Base exception**: InvalidOperationException: The calling thread must be STA, because many UI components require this.  
@@ -23,13 +22,16 @@ When troubleshooting errors in Eto.Forms, be sure to check the inner exception(s
 ### Problem: The .app bundle application compiled on Windows does not run on Mac
 This is usually because the executable bit is not set on the executable file within the .app bundle.  Since windows file systems (NTFS, usually) do not support executable bits like *nix file systems, this information is lost.
 
-To fix this, you can set the executable bit after copying the .app bundle, and clear any attributes:
+For development or testing purposes, you can get your apps to run on Mac by running these commands:
 
 ```
 chmod +x MyApplication.Desktop.app/Contents/MacOS/MyApplication.Desktop
 xattr -c MyApplication.Desktop.app
 ```
 
+In order to distribute your apps to run on the Mac they should be [code signed and notarized](https://developer.apple.com/developer-id/).  Details on how to do that via command line are [here for code signing](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW2) and [here for notarization](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
+
+You should also package your app in a .dmg or .pkg for distribution.  [This site](https://www.recitalsoftware.com/blogs/148-howto-build-a-dmg-file-from-the-command-line-on-mac-os-x) has some good details on how to do that.
 ### Problem: My Mac application doesn't run from the command line
 To run an .app bundle on macOS you cannot use mono or dotnet at the command line to run it, you must run the native executable to launch the application using MonoMac or Xamarin.Mac, or use open. The native executable is within the `Contents/MacOS` folder in the .app bundle. E.g. from Terminal:
 
