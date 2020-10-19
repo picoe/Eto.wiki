@@ -6,6 +6,8 @@ The style is applied using the Style property for each control.  In the platform
 
 To make your style apply to all created controls, pass a ``null`` as the style alias.
 
+Note that spaces delimit multiple styles, so your style identifiers should not include a space.
+
 ## Example
 This example shows how to change the highlight style of a listview for MonoMac/Cocoa apps.  Each time a list box is created with the style of "main-list", it will execute the platform-specific code.
 
