@@ -3,7 +3,7 @@ Useful hints when using Eto's Xaml (.xeto) for defining your UI
 
 ## Using images or other resources:
 
-When you want to use images in your xaml (.xeto) or other embedded resources, you can use the [ResourceExtension](https://github.com/picoe/Eto/blob/develop/src/Eto.Serialization.Xaml/Extensions/ResourceExtension.cs) markup extension like so:
+When you want to use images in your xaml (.xeto) or other embedded resources, you can use the [ResourceExtension](https://github.com/picoe/Eto/blob/develop/src/Eto.Serialization.Xaml/Extensions/ResourceExtension.cs) markup extension.
 
 1. Add your image(s) to the project
 2. Set them as **embedded resource**
