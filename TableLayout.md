@@ -149,12 +149,12 @@ var layout = new TableLayout
 		new TableRow {
 			ScaleHeight = true,
 			Cells = {
-				new Label { Text = "Third Row" }, 
+				new Label { Text = "Second Row" }, 
 				new ListBox()
 			}
 		},
 		new TableRow(
-			new Label { Text = "Second Row" }, 
+			new Label { Text = "Third Row" }, 
 			TableLayout.AutoSized(new DropDown())
 		),
 	}
