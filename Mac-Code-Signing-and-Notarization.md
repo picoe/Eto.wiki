@@ -5,7 +5,7 @@ Eto.Forms provides msbuild targets that will automatically code sign and notariz
 1. Get an [Apple developer account](https://developer.apple.com/programs/enroll/).
 2. Import your code signing and notarization certificates.  For GitHub Actions, [`apple-actions/import-codesign-certs`](https://github.com/apple-actions/import-codesign-certs) has been used with success.
 3. (Optional) create an app-specific password for your apple developer account [here](https://appleid.apple.com/account/manage) to use for notarization
-3. Store your apple notarization credentials in the keychain using altool with the name AC_PASSWORD:
+3. Store your apple notarization credentials in the keychain using altool with the name AC_PASSWORD (replace the ${{ secrets.* }} with the appropriate values, or add the secrets to your GitHub Actions project or organization):
     ```
     xcrun altool --store-password-in-keychain-item "AC_PASSWORD" -u "${{ secrets.AC_USERNAME }}" -p "${{ secrets.AC_PASSWORD }}"
     ```
