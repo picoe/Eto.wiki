@@ -1,4 +1,4 @@
-The easiest way to get started with Eto.Forms is to use the Visual Studio or Xamarin Studio addins. These addins provide a way to create new Eto.Forms projects very easily, either with a single launcher or separate launchers per platform.
+The easiest way to get started with Eto.Forms is to use the Visual Studio extensions or dotnet new. These provide a way to create new Eto.Forms projects very easily, either with a single project or separate launcher projects per platform.
 
 ## Visual Studio 2019
 
@@ -28,6 +28,8 @@ Now you can easily create a new project using the **Multiplatform > App > Eto.Fo
 
 **Note** You must also install the latest version [Xcode](https://developer.apple.com/xcode/) if you want to use the Xamarin.Mac platform.
 
+For the Eto.Mac64 platform using .NET 5+, you need to set the startup program to the executable within the .app bundle, something like `bin/Debug/net6.0/MyApp.Mac.app/Contents/MacOS/MyApp.Mac`, which allows you to run from VS for Mac but not debug (a limitation of VS for Mac).  To debug you can use net48 or use XamMac2 instead.
+
 ## dotnet new
 
 With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run the following from the command line:
@@ -49,4 +51,4 @@ With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run 
 
 VS Code is a great alternative to using VS 2019 or VS for Mac and supports .NET Core and mono debugging.
 
-For Eto.Mac targets, you need to set the "program" variable to the executable within the .app bundle, something like `${workspaceFolder}/MyApp.Mac/bin/Debug/netcoreapp3.1/MyApp.Mac.app/Contents/MacOS/MyApp.Mac`
+For Eto.Mac targets, you need to set the "program" variable to the executable within the .app bundle, something like `${workspaceFolder}/MyApp.Mac/bin/Debug/net6.0/MyApp.Mac.app/Contents/MacOS/MyApp.Mac`
