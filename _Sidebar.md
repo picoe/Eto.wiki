@@ -7,5 +7,6 @@
 - [Embedding Eto.Forms](Embedding-Eto.Forms-in-an-existing-application "How to embed Eto.Forms in an existing native application")
 - [Xaml Tips and Tricks](Xaml-Tips-And-Tricks "Tips for using Eto with xaml")
 - [API Documentation](http://api.etoforms.picoe.ca "API documentation for Eto")
+- [Publishing your app](Publishing-your-App "For guides on what to do if you want to release your Application")
 - [Troubleshooting and Common Problems](Troubleshooting-and-Common-Problems "Something not working right? start here")
 - [Contributing](Contributing "Guide for contributing to the project")
