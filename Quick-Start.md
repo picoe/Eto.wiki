@@ -52,3 +52,12 @@ With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run 
 VS Code is a great alternative to using VS 2019 or VS for Mac and supports .NET Core and mono debugging.
 
 For Eto.Mac targets, you need to set the "program" variable to the executable within the .app bundle, something like `${workspaceFolder}/MyApp.Mac/bin/Debug/net6.0/MyApp.Mac.app/Contents/MacOS/MyApp.Mac`
+
+## JetBrains Rider
+
+JetBrains Rider is a great cross-platform alternative for Visual Studio.  
+With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run the following from the command line: `dotnet new -i "Eto.Forms.Templates::*"` 
+
+Now you can easily create a new project using the **Eto Application** template.
+
+For Eto.Mac targets, you need to set the startup program to the executable within the .app bundle, something like `bin/Debug/net6.0/MyApp.Mac.app/Contents/MacOS/MyApp.Mac`.
