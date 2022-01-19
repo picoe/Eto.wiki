@@ -13,7 +13,7 @@ Please keep the following notes in mind:
     - https://specifications.freedesktop.org/desktop-entry-spec/latest/
     - https://wiki.archlinux.org/title/Desktop_entries
     - https://help.ubuntu.com/community/UnityLaunchersAndDesktopFiles
-- Users will have to install dependencies to run your program first. This includes: [the .NET Core runtime version of the project you're using](https://docs.microsoft.com/en-us/dotnet/core/install/linux) **or** mono if you're using .NET Framework, `gtk3`, `webkitgtk`, `openssl`, `icu` and `libappindicator`. The latter 4 should be preinstalled on most distros, but this isn't a guarantee.  
+- Users will have to install dependencies to run your program first. This includes: [the .NET Core runtime version of the project you're using](https://docs.microsoft.com/en-us/dotnet/core/install/linux) **or** mono if you're using .NET Framework, `gtk3`, `webkitgtk`, `openssl`, `icu` and `libappindicator`. The latter 5 should be preinstalled on most distros, but this isn't a guarantee.  
 NOTE FOR DEBIAN USERS: Debian 11 "bullseye" removed `libappindicator` from their package repos, and their alternative `libayatana-appindicator` currently does not work with Eto. They can circumvent this by going [here](https://packages.debian.org/buster/amd64/libappindicator3-1/download) to either install `libappindicator` from there or follow the instructions listed there to add the "buster" repos to their package manager
 - If you want to package the dependencies with your app, you have a few choices:
     - Create distro-specific packaging formats.
