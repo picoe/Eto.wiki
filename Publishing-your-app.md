@@ -37,6 +37,9 @@ xattr -c MyApplication.Desktop.app
 
 ```
 
-In order to distribute your apps to run on the Mac they should be [code signed and notarized](https://developer.apple.com/developer-id/).  Details on how to do that via command line are [here for code signing](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW2) and [here for notarization](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
+In order to distribute your apps to run on the Mac they should be [code signed and notarized](https://developer.apple.com/developer-id/).  Details on how to do that via command line are [here for code signing](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW2) and [here for notarization](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow). See [#Mac-Code-Signing-and-Notarization](https://github.com/picoe/Eto/wiki/Mac-Code-Signing-and-Notarization) page for more information.
 
 You should also package your app in a .dmg or .pkg for distribution. [This site](https://www.recitalsoftware.com/blogs/148-howto-build-a-dmg-file-from-the-command-line-on-mac-os-x) has some good details on how to do that.
+
+For Mac64 targets, it's recommended to publish your app as a [self-contained](https://docs.microsoft.com/en-us/dotnet/core/deploying/#publish-self-contained) application if you intend to have M1 support.
+For unified builds, [single-file](https://docs.microsoft.com/en-us/dotnet/core/deploying/single-file/overview) deployment is needed as well.
