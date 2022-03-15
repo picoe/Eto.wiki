@@ -45,3 +45,29 @@ layout.BeginVertical (); // buttons section
 layout.AddRow (null, new Button { Text = "Cancel" }, new Button { Text = "Ok" });
 layout.EndVertical ();
 ```	
+
+Or a XAML example:
+
+```xml
+<DynamicLayout Spacing="10,5">
+	<DynamicRow>
+		<Label VerticalAlignment="Center">Server url:</Label>
+		<TextBox PlaceholderText="https://192.168.1.101:8443" />
+	</DynamicRow>
+	<DynamicRow>
+		<Label VerticalAlignment="Center">Username:</Label>
+		<TextBox PlaceholderText="myusername" />
+	</DynamicRow>
+	<DynamicRow>
+		<Label VerticalAlignment="Center">Password:</Label>
+		<PasswordBox Height="25" />
+	</DynamicRow>
+	<DynamicRow>
+		<Label VerticalAlignment="Center">Client certificate fingerprint:</Label>
+		<TextBox PlaceholderText="c94955f0e345b1e1248aa97abf01ec0e8f0f9dd7" />
+	</DynamicRow>
+	<DynamicRow>
+		<CheckBox Text="Use values next time" />
+	</DynamicRow>
+</DynamicLayout>
+```	
