@@ -10,9 +10,9 @@ Note that **Eto.Gtk2** and **Eto.Gtk3** platforms are considered obsolete, and y
 
 On Windows, you can run either **Eto.Gtk** or **Eto.Gtk2**.
 
-For **Eto.Gtk**, you must install [Gtk+ 3](https://linkify.me/hzcSEy5).
+For **Eto.Gtk**, you must install [Gtk+ 3](https://www.gtk.org/docs/installations/windows/).
 
-For **Eto.Gtk2**, you must install [gtk# for .NET](https://linkify.me/OdB7iXP), then restart your computer.
+For **Eto.Gtk2**, you must install [gtk# for .NET](https://www.mono-project.com/docs/gui/gtksharp/installer-for-net-framework/), then restart your computer.
 
 ## Mac
 
