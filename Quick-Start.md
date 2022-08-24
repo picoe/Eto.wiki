@@ -30,12 +30,12 @@ Now you can easily create a new project using the **Multiplatform > App > Eto.Fo
 
 **Note** Debugging .NET 5+ applications only works on VS 2022.
 
-## dotnet new
+## Command Line with dotnet new
 
 With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run the following from the command line:
 
 ```bash
-> dotnet new -i "Eto.Forms.Templates::*"
+> dotnet new -i Eto.Forms.Templates
 > dotnet new etoapp --help  # shows project creation options
 > mkdir MyApp
 > cd MyApp
@@ -44,6 +44,8 @@ With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run 
 > dotnet build MyApp.Wpf/MyApp.Wpf.csproj
 > dotnet build MyApp.Gtk/MyApp.Gtk.csproj
 ```
+
+You can then run using `dotnet run` in the target folders for the platform you are on.
 
 **Note** you currently cannot build .NET Core based WPF or WinForms apps on non-windows platforms.  Instead, you can build each of the .csproj's directly or create solution configurations for each platform.
 
