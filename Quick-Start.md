@@ -2,7 +2,7 @@ The easiest way to get started with Eto.Forms is to use the Visual Studio extens
 
 ## Visual Studio for Windows
 
-Make sure you have installed the latest Visual Studio updates.  Then, install the extension by following these steps (or download for [VS 2019](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoFormsVisualStudioAddin) or [VS 2022](https://marketplace.visualstudio.com/items?itemName=CurtisWensley.EtoDevExtensionVisualStudio2022)):
+Make sure you have installed the latest Visual Studio updates.  Then, install the extension by following these steps (or download for [VS 2019](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) or [VS 2022](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)):
 
 1. Open **Extensions > Manage Extensions**
 2. Select **Online > Visual Studio Marketplace**
