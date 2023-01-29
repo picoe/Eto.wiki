@@ -28,7 +28,14 @@ NOTE FOR DEBIAN USERS: Debian 11 "bullseye" removed `libappindicator` from their
 
 ## Publish for Mac
 Simply compile your Mac project in the IDE of your choice, or compile it with `dotnet build` from the command line.  
-If you use a Xamarin.Mac project, it can only be compiled from MacOS.
+If you use a Xamarin.Mac or a `Eto.Platforms.macOS` project, it can only be compiled from MacOS.
+
+It is worth noting, that for a `Eto.Platforms.macOS` project you need to ensure the following:
+- That you have the macos dotnet workflow installed. If you don't, you can install it via `dotnet workflow install macos`.
+- That your project's output type is `Exe` and not `WinExe` as it otherwise won't compile
+- That your project's TFM has a `-macos` suffix (i.e. `net6.0-macos`)
+- That your RID is set to `osx-x64;osx-arm64` if you want to support both Intel and M1 Macs
+- That your project's `csproj` contains a `SupportedOSPlatformVersion` attribute, which should be set to the same version as the `LSMinimumSystemVersion` attribute in your `plist` file.
 
 If you compile from Windows, due to NTFS not supporting executable file bits, users will first have to mark the application as executable. This can either be done via a command line with:
 ```sh
