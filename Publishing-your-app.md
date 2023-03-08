@@ -31,7 +31,7 @@ Simply compile your Mac project in the IDE of your choice, or compile it with `d
 If you use a Xamarin.Mac or a `Eto.Platforms.macOS` project, it can only be compiled from MacOS.
 
 It is worth noting, that for a `Eto.Platforms.macOS` project you need to ensure the following:
-- That you have the macos dotnet workflow installed. If you don't, you can install it via `dotnet workflow install macos`.
+- That you have the macos dotnet workload installed. If you don't, you can install it via `dotnet workload install macos`.
 - That your project's output type is `Exe` and not `WinExe` as it otherwise won't compile
 - That your project's TFM has a `-macos` suffix (i.e. `net6.0-macos`)
 - That your RID is set to `osx-x64;osx-arm64` if you want to support both Intel and M1 Macs
