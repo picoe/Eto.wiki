@@ -29,9 +29,8 @@ chmod +x MyApplication.Desktop.app/Contents/MacOS/MyApplication.Desktop
 xattr -c MyApplication.Desktop.app
 ```
 
-In order to distribute your apps to run on the Mac they should be [code signed and notarized](https://developer.apple.com/developer-id/).  Details on how to do that via command line are [here for code signing](https://developer.apple.com/library/archive/documentation/Security/Conceptual/CodeSigningGuide/Procedures/Procedures.html#//apple_ref/doc/uid/TP40005929-CH4-SW2) and [here for notarization](https://developer.apple.com/documentation/xcode/notarizing_macos_software_before_distribution/customizing_the_notarization_workflow).
+To distribute your apps to run on the Mac without these steps, they need to be [[code signed and notarized|Mac-Code-Signing-and-Notarization]].  
 
-You should also package your app in a .dmg or .pkg for distribution.  [This site](https://www.recitalsoftware.com/blogs/148-howto-build-a-dmg-file-from-the-command-line-on-mac-os-x) has some good details on how to do that.
 ### Problem: My Mac application doesn't run from the command line
 To run an .app bundle on macOS you cannot use mono or dotnet at the command line to run it, you must run the native executable to launch the application using MonoMac or Xamarin.Mac, or use open. The native executable is within the `Contents/MacOS` folder in the .app bundle. E.g. from Terminal:
 
