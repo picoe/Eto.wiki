@@ -12,24 +12,6 @@ Make sure you have installed the latest Visual Studio updates.  Then, install th
 
 Now you can easily create a new project using the **Eto.Forms Application** template.
 
-
-## Visual Studio for Mac
-
-First, install the extension by following these steps:
-
-1. Download the latest `Eto.DevExtension.VisualStudio.Mac.*.mpack` from [here](https://github.com/picoe/Eto.DevExtensions/releases/latest), depending on your VS version.
-2. Open **Visual Studio > Extensions...** (Mac)
-2. Click **Install from file...**
-3. Select the .mpack file and click **Open**
-4. Click **Install** to install the extension
-5. Restart Visual Studio for Mac
-
-Now you can easily create a new project using the **Multiplatform > App > Eto.Forms > Application** template.
-
-**Note** You must also install the latest version [Xcode](https://developer.apple.com/xcode/) if you want to use the Xamarin.Mac or macOS platforms.
-
-**Note** Debugging .NET 5+ applications only works on VS 2022.
-
 ## Command Line with dotnet new
 
 With the [.NET Core SDK](https://www.microsoft.com/net/download) installed, run the following from the command line:
