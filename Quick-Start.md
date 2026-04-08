@@ -7,7 +7,7 @@ Make sure you have installed the latest Visual Studio updates.  Then, install th
 1. Open **Extensions > Manage Extensions**
 2. Select **Online > Visual Studio Marketplace**
 3. In the search box, type ``Eto.Forms``
-4. Select **Eto.Forms Visual Studio Addin** and click **Download**
+4. Select **Eto.Forms Templates and Previewer** and click **Download**
 5. Restart Visual Studio to install the extension.
 
 Now you can easily create a new project using the **Eto.Forms Application** template.
